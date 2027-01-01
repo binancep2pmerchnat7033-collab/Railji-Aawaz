@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /api/
+Disallow: /rr/
+Disallow: /sv/
+Disallow: /gq/
+
+Sitemap: https://railji.in/sitemap.xml

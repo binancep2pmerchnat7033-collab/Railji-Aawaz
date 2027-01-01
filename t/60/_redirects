@@ -1,0 +1,3 @@
+/rr/v1/*  https://api.railradar.in/v1/:splat  200
+/sv/*  https://api.sarvam.ai/:splat  200
+/gq/*  https://api.groq.com/:splat  200
