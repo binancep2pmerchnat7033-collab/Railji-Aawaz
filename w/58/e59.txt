@@ -1,0 +1,130 @@
+index.html
+¤¤
+if(ctx()){if(n<6&&(x=hit(T,GL))
+¤
+if(ctx()&&!/\d{4}/.test(num(T))){if(n<6&&(x=hit(T,GL))
+¤¤
+<script src="bhasha6.js"></script>
+¤
+§<script src="bol-hi.js" defer></script>
+¤¤
+};let HWM=null;const boli=s=>{
+¤
+};let HWM=null;
+// a name said by the voice: each word in the letters of its language, so no English letters reach a Hindi, Bangla, Marathi, Gujarati or Telugu voice
+const BM={},bw=(l,w)=>{let m=BM[l];if(!m){if(!window.BOL||!BOL[l])return;m=BM[l]=new Map(BOL[l].split('|').map(x=>{const i=x.indexOf(' ');return[x.slice(0,i),x.slice(i+1)]}))}return m.get(w.toLowerCase())},nsp=s=>s.replace(/\b(Dr)\. ?|\b(Cantt|Pass|T)\. ?(?=[a-z]|Passenger|Express|Garib|SF|Special|MEMU|Mail)/g,(m,a,b)=>(a||b)+' ').replace(/\bH Nizamuddin/g,'Hazrat Nizamuddin').replace(/([a-z])-?([A-Z])/g,'$1 $2').replace(/([A-Za-z])['’](?=[a-z])/g,'$1');
+const boli=(s,show)=>{
+¤¤
+return s.replace(/([a-z])-([A-Z])/g,'$1 $2').replace(/[A-Za-z]+/g,w=>HW[w.toLowerCase()]||HWM?.get(w.toLowerCase())||w)}
+¤
+if(!show)s=nsp(s).replace(/(?<!\d)\d{5}(?!\d)/g,x=>[...x].join(' '));return s.replace(/([a-z])-([A-Z])/g,'$1 $2').replace(/[A-Za-z]+/g,w=>!show&&bw('hi',w)||HW[w.toLowerCase()]||HWM?.get(w.toLowerCase())||w)}
+¤¤
+const tn=v=>{if(!(dv||SAY&&SC))return v;const h=boli('अ '+v).slice(2);
+¤
+const sw=v=>LG==='en'?nsp(v).replace(/\bJn\b/g,'Junction').replace(/\bTrm\b/g,'Terminal').replace(/\b(CSMT|LTT|DDU|SMVT|MEMU|DEMU)\b/g,x=>/M[EM]/.test(x)?x[0]+x.slice(1).toLowerCase():[...x].join(' ')).replace(/Sikkimmahananda/,'Sikkim Mahananda'):nsp(v).replace(/[A-Za-z]+/g,w=>bw(LG,w)||w);
+ const tn=v=>{if(SAY&&(LG==='en'||window.BOL&&BOL[LG]))return sw(v);if(!(dv||SAY&&SC))return v;const h=boli('अ '+v,!SAY).slice(2);
+¤¤
+const nm=x=>{const c=names().get(x);if(!c)return x;
+¤
+§if(SAY&&(LG==='en'||window.BOL&&BOL[LG]))return sw(x);
+¤¤
+dur=x=>x.replace(/(\d+) (din|d|ghante|ghanta|h|minute|min)\b/g,(m,n,u)=>n+' '+(n==='1'?U1:UN)[u[0]==='d'?0:u[0]==='g'||u==='h'?1:2]);
+¤
+dur=x=>x.replace(/(\d+) (din|d|ghante|ghanta|h|minute|min)\b/g,(m,n,u)=>{const i=u[0]==='d'?0:u[0]==='g'||u==='h'?1:2;return n+' '+(SAY&&LG==='en'?['day','hour','minute'][i]+(n==='1'?'':'s'):(n==='1'?U1:UN)[i])});
+¤¤
+return(day?day+' ':'')+PT[p]+' '+h+(+mm?':'+mm:'')+AF};
+¤
+const H=(day?day+' ':'')+PT[p]+' '+h,M=+mm;if(SAY){const w={bn:M?`টা ${M} মিনিটে`:'টায়',mr:M?` वाजून ${M} मिनिटांनी`:' वाजता',gu:M?` વાગીને ${M} મિનિટે`:' વાગ્યે',te:M?` ${h===1?'గంట':'గంటల'} ${M} ${M===1?'నిమిషానికి':'నిమిషాలకు'}`:h===1?' గంటకు':' గంటలకు'}[LG];if(w)return H+w}return H+(M?':'+mm:'')+AF};
+ // the small word after a length of time joins it, as people say it
+ const jod=s=>LG==='mr'?s.replace(/(दिवस|तास|मिनिटे|मिनिट) (नंतर|मध्ये)/g,(m,u,w)=>({दिवस:'दिवसां',तास:'तासां',मिनिटे:'मिनिटां',मिनिट:'मिनिटा'})[u]+(w==='नंतर'?'नंतर':'त')):LG==='te'?s.replace(/(రోజులు|గంటలు|నిమిషాలు|రోజు|గంట|నిమిషం) (తర్వాత|లో(?![\u0c00-\u0c7f]))/g,(m,u,w)=>w==='లో'?({రోజులు:'రోజుల్లో',గంటలు:'గంటల్లో',నిమిషాలు:'నిమిషాల్లో'})[u]||u+'లో':u.replace(/లు$/,'ల')+' '+w):s;
+¤¤
+const say=x=>{SAY=true;try{return t(x)}finally{SAY=false}};
+¤
+const say=x=>{SAY=true;try{return jod(t(x.replace(/\b(Dr)\. ?|\b(Cantt|Pass|T)\. ?(?=[a-z]|Passenger|Express|Garib|SF|Special|MEMU|Mail)/g,(m,a,b)=>(a||b)+' '))).replace(/(?<!\d)\d{5}(?!\d)/g,x=>[...x].join(' '))}finally{SAY=false}};if(['bn','gu','mr','te'].includes(LG)){const e=document.createElement('script');e.src='bol-'+LG+'.js';document.head.append(e)}
+¤¤
+PA.push([new RegExp('^'+re+'$'),k,o,s.replace(/\{\w\}/g,'').length])
+¤
+PA.push([new RegExp('^'+re+'$'),k,o,s.replace(/\{\w\}/g,'').length,s.startsWith('{T} {n}')])
+¤¤
+for(const[re,k,o]of PA){const m=s.match(re);if(!m)continue;if(
+¤
+for(const[re,k,o,,tn2]of PA){const m=s.match(re);if(!m)continue;if(tn2){ // a train and a station side by side: the longest ending that is a station
+ const w=(m[1]+' '+m[2]).split(' '),j=w.findIndex((x,i)=>i&&names().has(w.slice(i).join(' ')));if(j<0)continue;m[1]=w.slice(0,j).join(' ');m[2]=w.slice(j).join(' ')}if(
+¤¤
+if(!NM.has(N[c].e))NM.set(N[c].e,c)}return NM}
+¤
+if(!NM.has(N[c].e)){NM.set(N[c].e,c);if(/\bDr\./.test(N[c].e))NM.set(N[c].e.replace(/\bDr\. ?/g,'Dr '),c)}}return NM}
+¤¤
+const V=57,
+¤
+const V=58,
+¤¤
+RailJi v57
+¤
+RailJi v58
+¤¤
+<i id="vver">v57</i>
+¤
+<i id="vver">v58</i>
+¤¤¤
+sw.js
+¤¤
+'rs58'
+¤
+'rs59'
+¤¤
+'/bhasha6.js',
+¤
+§'/bol-hi.js',
+¤¤¤
+bhasha6.js
+¤¤
+// source, then Hindi, English, Bangla, Marathi, Gujarati, Telugu
+window.BH6=`
+¤
+§{n} se {n} ke liye pehli train {T} hai, {n} station se {t}, yaani {d} baad.|{0} से {1} के लिए पहली ट्रेन {2} है, {3} स्टेशन से {4}, यानी {5} बाद।|The first train from {0} to {1} is {2}, from {3} station at {4}, which is in {5}.|{0} থেকে {1} যাওয়ার প্রথম ট্রেন {2}, {3} স্টেশন থেকে {4}, মানে {5} পরে।|{0} ते {1} पहिली गाडी {2} आहे, {3} स्थानकावरून {4}, म्हणजे {5} नंतर.|{0} થી {1} ની પહેલી ટ્રેન {2} છે, {3} સ્ટેશનથી {4}, એટલે {5} પછી.|{0} నుండి {1} కు మొదటి రైలు {2}, {3} స్టేషన్ నుండి {4}, అంటే {5} తర్వాత.
+{n} se {n} ke liye aakhri train {T} hai, {t}, yaani {d} baad.|{0} से {1} के लिए आख़िरी ट्रेन {2} है, {3}, यानी {4} बाद।|The last train from {0} to {1} is {2}, at {3}, which is in {4}.|{0} থেকে {1} যাওয়ার শেষ ট্রেন {2}, {3}, মানে {4} পরে।|{0} ते {1} शेवटची गाडी {2} आहे, {3}, म्हणजे {4} नंतर.|{0} થી {1} ની છેલ્લી ટ્રેન {2} છે, {3}, એટલે {4} પછી.|{0} నుండి {1} కు చివరి రైలు {2}, {3}, అంటే {4} తర్వాత.
+{n} se {n} ke liye aakhri train {T} hai, {n} station se {t}.|{0} से {1} के लिए आख़िरी ट्रेन {2} है, {3} स्टेशन से {4}।|The last train from {0} to {1} is {2}, from {3} station at {4}.|{0} থেকে {1} যাওয়ার শেষ ট্রেন {2}, {3} স্টেশন থেকে {4}।|{0} ते {1} शेवटची गाडी {2} आहे, {3} स्थानकावरून {4}.|{0} થી {1} ની છેલ્લી ટ્રેન {2} છે, {3} સ્ટેશનથી {4}.|{0} నుండి {1} కు చివరి రైలు {2}, {3} స్టేషన్ నుండి {4}.
+{n} se {n} ke liye aakhri train {T} hai, {n} station se {t}, yaani {d} baad.|{0} से {1} के लिए आख़िरी ट्रेन {2} है, {3} स्टेशन से {4}, यानी {5} बाद।|The last train from {0} to {1} is {2}, from {3} station at {4}, which is in {5}.|{0} থেকে {1} যাওয়ার শেষ ট্রেন {2}, {3} স্টেশন থেকে {4}, মানে {5} পরে।|{0} ते {1} शेवटची गाडी {2} आहे, {3} स्थानकावरून {4}, म्हणजे {5} नंतर.|{0} થી {1} ની છેલ્લી ટ્રેન {2} છે, {3} સ્ટેશનથી {4}, એટલે {5} પછી.|{0} నుండి {1} కు చివరి రైలు {2}, {3} స్టేషన్ నుండి {4}, అంటే {5} తర్వాత.
+{n} se {n} ke liye agli train {T} hai, {t}.|{0} से {1} के लिए अगली ट्रेन {2} है, {3}।|The next train from {0} to {1} is {2}, at {3}.|{0} থেকে {1} যাওয়ার পরের ট্রেন {2}, {3}।|{0} ते {1} पुढची गाडी {2} आहे, {3}.|{0} થી {1} ની આગલી ટ્રેન {2} છે, {3}.|{0} నుండి {1} కు తదుపరి రైలు {2}, {3}.
+{n} se {n} ke liye agli train {T} hai, {t}, yaani {d} baad.|{0} से {1} के लिए अगली ट्रेन {2} है, {3}, यानी {4} बाद।|The next train from {0} to {1} is {2}, at {3}, which is in {4}.|{0} থেকে {1} যাওয়ার পরের ট্রেন {2}, {3}, মানে {4} পরে।|{0} ते {1} पुढची गाडी {2} आहे, {3}, म्हणजे {4} नंतर.|{0} થી {1} ની આગલી ટ્રેન {2} છે, {3}, એટલે {4} પછી.|{0} నుండి {1} కు తదుపరి రైలు {2}, {3}, అంటే {4} తర్వాత.
+{n} se {n} ke liye agli train {T} hai, {n} station se {t}.|{0} से {1} के लिए अगली ट्रेन {2} है, {3} स्टेशन से {4}।|The next train from {0} to {1} is {2}, from {3} station at {4}.|{0} থেকে {1} যাওয়ার পরের ট্রেন {2}, {3} স্টেশন থেকে {4}।|{0} ते {1} पुढची गाडी {2} आहे, {3} स्थानकावरून {4}.|{0} થી {1} ની આગલી ટ્રેન {2} છે, {3} સ્ટેશનથી {4}.|{0} నుండి {1} కు తదుపరి రైలు {2}, {3} స్టేషన్ నుండి {4}.
+{n} se {n} ke liye agli train {T} hai, {n} station se {t}, yaani {d} baad.|{0} से {1} के लिए अगली ट्रेन {2} है, {3} स्टेशन से {4}, यानी {5} बाद।|The next train from {0} to {1} is {2}, from {3} station at {4}, which is in {5}.|{0} থেকে {1} যাওয়ার পরের ট্রেন {2}, {3} স্টেশন থেকে {4}, মানে {5} পরে।|{0} ते {1} पुढची गाडी {2} आहे, {3} स्थानकावरून {4}, म्हणजे {5} नंतर.|{0} થી {1} ની આગલી ટ્રેન {2} છે, {3} સ્ટેશનથી {4}, એટલે {5} પછી.|{0} నుండి {1} కు తదుపరి రైలు {2}, {3} స్టేషన్ నుండి {4}, అంటే {5} తర్వాత.
+{n} se {n} ke liye sabse jaldi pahunchane wali train {T} hai, {t}.|{0} से {1} के लिए सबसे जल्दी पहुँचाने वाली ट्रेन {2} है, {3}।|The fastest train from {0} to {1} is {2}, at {3}.|{0} থেকে {1} যাওয়ার সবচেয়ে তাড়াতাড়ি পৌঁছানোর ট্রেন {2}, {3}।|{0} ते {1} सर्वात लवकर पोहोचणारी गाडी {2} आहे, {3}.|{0} થી {1} ની સૌથી વહેલી પહોંચાડતી ટ્રેન {2} છે, {3}.|{0} నుండి {1} కు అన్నిటికంటే త్వరగా చేరే రైలు {2}, {3}.
+{n} se {n} ke liye sabse jaldi pahunchane wali train {T} hai, {t}, yaani {d} baad.|{0} से {1} के लिए सबसे जल्दी पहुँचाने वाली ट्रेन {2} है, {3}, यानी {4} बाद।|The fastest train from {0} to {1} is {2}, at {3}, which is in {4}.|{0} থেকে {1} যাওয়ার সবচেয়ে তাড়াতাড়ি পৌঁছানোর ট্রেন {2}, {3}, মানে {4} পরে।|{0} ते {1} सर्वात लवकर पोहोचणारी गाडी {2} आहे, {3}, म्हणजे {4} नंतर.|{0} થી {1} ની સૌથી વહેલી પહોંચાડતી ટ્રેન {2} છે, {3}, એટલે {4} પછી.|{0} నుండి {1} కు అన్నిటికంటే త్వరగా చేరే రైలు {2}, {3}, అంటే {4} తర్వాత.
+{n} se {n} ke liye sabse jaldi pahunchane wali train {T} hai, {n} station se {t}.|{0} से {1} के लिए सबसे जल्दी पहुँचाने वाली ट्रेन {2} है, {3} स्टेशन से {4}।|The fastest train from {0} to {1} is {2}, from {3} station at {4}.|{0} থেকে {1} যাওয়ার সবচেয়ে তাড়াতাড়ি পৌঁছানোর ট্রেন {2}, {3} স্টেশন থেকে {4}।|{0} ते {1} सर्वात लवकर पोहोचणारी गाडी {2} आहे, {3} स्थानकावरून {4}.|{0} થી {1} ની સૌથી વહેલી પહોંચાડતી ટ્રેન {2} છે, {3} સ્ટેશનથી {4}.|{0} నుండి {1} కు అన్నిటికంటే త్వరగా చేరే రైలు {2}, {3} స్టేషన్ నుండి {4}.
+{n} se {n} ke liye sabse jaldi pahunchane wali train {T} hai, {n} station se {t}, yaani {d} baad.|{0} से {1} के लिए सबसे जल्दी पहुँचाने वाली ट्रेन {2} है, {3} स्टेशन से {4}, यानी {5} बाद।|The fastest train from {0} to {1} is {2}, from {3} station at {4}, which is in {5}.|{0} থেকে {1} যাওয়ার সবচেয়ে তাড়াতাড়ি পৌঁছানোর ট্রেন {2}, {3} স্টেশন থেকে {4}, মানে {5} পরে।|{0} ते {1} सर्वात लवकर पोहोचणारी गाडी {2} आहे, {3} स्थानकावरून {4}, म्हणजे {5} नंतर.|{0} થી {1} ની સૌથી વહેલી પહોંચાડતી ટ્રેન {2} છે, {3} સ્ટેશનથી {4}, એટલે {5} પછી.|{0} నుండి {1} కు అన్నిటికంటే త్వరగా చేరే రైలు {2}, {3} స్టేషన్ నుండి {4}, అంటే {5} తర్వాత.
+{T} apni manzil {n} pahunch chuki hai.|{0} अपनी मंज़िल {1} पहुँच चुकी है।|{0} has reached its last station, {1}.|{0} শেষ স্টেশন {1} পৌঁছে গেছে।|{0} शेवटचे स्थानक {1} येथे पोहोचली आहे.|{0} છેલ્લા સ્ટેશન {1} પહોંચી ગઈ છે.|{0} చివరి స్టేషన్ {1} చేరుకుంది.
+{T} andaze se {n} station pahunch gayi hogi.|{0} अंदाज़े से {1} स्टेशन पहुँच गई होगी।|{0} has probably reached {1} station.|{0} অনুমানে {1} স্টেশনে পৌঁছে গেছে।|{0} अंदाजे {1} स्थानकावर पोहोचली असेल.|{0} અંદાજે {1} સ્ટેશન પહોંચી ગઈ હશે.|{0} అంచనా ప్రకారం {1} స్టేషన్ చేరుకుని ఉండవచ్చు.
+Pakki khabar abhi aani hai.|पक्की ख़बर अभी आनी है।|This is not confirmed yet.|পাকা খবর এখনও আসেনি।|पक्की माहिती अजून यायची आहे.|પાકી ખબર હજી આવવાની બાકી છે.|ఖచ్చితమైన సమాచారం ఇంకా రావాలి.
+{n} ka platform mere paas nahi hai.|{0} का प्लेटफ़ॉर्म मेरे पास नहीं है।|I do not have the platform at {0}.|{0} এর প্ল্যাটফর্ম আমার কাছে নেই।|{0} चा प्लॅटफॉर्म माझ्याकडे नाही.|{0} નું પ્લેટફોર્મ મારી પાસે નથી.|{0} ప్లాట్<zn>ఫారం వివరాలు నా దగ్గర లేవు.
+Station ke board par dekh lijiye.|स्टेशन के बोर्ड पर देख लीजिए।|Please check the board at the station.|স্টেশনের বোর্ডে দেখে নিন।|स्थानकाच्या बोर्डवर पहा.|સ્ટેશનના બોર્ડ પર જોઈ લો.|స్టేషన్ బోర్డుపై చూడండి.
+Board par dekh lijiye.|बोर्ड पर देख लीजिए।|Please check the board.|বোর্ডে দেখে নিন।|बोर्डवर पहा.|બોર્ડ પર જોઈ લો.|బోర్డుపై చూడండి.
+{n} par ye train aam taur par platform {x} par aati hai.|{0} पर यह ट्रेन आम तौर पर प्लेटफ़ॉर्म {1} पर आती है।|At {0} this train usually comes on platform {1}.|{0} এ এই ট্রেন সাধারণত {1} নম্বর প্ল্যাটফর্মে আসে।|{0} येथे ही गाडी साधारणपणे प्लॅटफॉर्म {1} वर येते.|{0} પર આ ટ્રેન સામાન્ય રીતે પ્લેટફોર્મ {1} પર આવે છે.|{0} లో ఈ రైలు సాధారణంగా ప్లాట్<zn>ఫారం {1} పైకి వస్తుంది.
+{T} aam taur par platform {x} se jaati hai.|{0} आम तौर पर प्लेटफ़ॉर्म {1} से जाती है।|{0} usually leaves from platform {1}.|{0} সাধারণত {1} নম্বর প্ল্যাটফর্ম থেকে ছাড়ে।|{0} साधारणपणे प्लॅटफॉर्म {1} वरून सुटते.|{0} સામાન્ય રીતે પ્લેટફોર્મ {1} પરથી ઊપડે છે.|{0} సాధారణంగా ప్లాట్<zn>ఫారం {1} నుండి బయలుదేరుతుంది.
+{T} ka number {x} hai.|{0} का नंबर {1} है।|The number of {0} is {1}.|{0} এর নম্বর {1}।|{0} चा नंबर {1} आहे.|{0} નો નંબર {1} છે.|{0} నంబర్ {1}.
+Aapke sabse paas {n} station hai, {k} kilometer door.|आपके सबसे पास {0} स्टेशन है, {1} किलोमीटर दूर।|The station nearest to you is {0}, {1} kilometres away.|আপনার সবচেয়ে কাছের স্টেশন {0}, {1} কিলোমিটার দূরে।|तुमच्या सर्वात जवळचे स्थानक {0} आहे, {1} किलोमीटर दूर.|તમારી સૌથી નજીકનું સ્ટેશન {0} છે, {1} કિલોમીટર દૂર.|మీకు దగ్గరలో ఉన్న స్టేషన్ {0}, {1} కిలోమీటర్ల దూరం.
+Aapke sabse paas {n} station hai, {k} meter door.|आपके सबसे पास {0} स्टेशन है, {1} मीटर दूर।|The station nearest to you is {0}, {1} metres away.|আপনার সবচেয়ে কাছের স্টেশন {0}, {1} মিটার দূরে।|तुमच्या सर्वात जवळचे स्थानक {0} आहे, {1} मीटर दूर.|તમારી સૌથી નજીકનું સ્ટેશન {0} છે, {1} મીટર દૂર.|మీకు దగ్గరలో ఉన్న స్టేషన్ {0}, {1} మీటర్ల దూరం.
+{n} se {n}:|{0} से {1}:|{0} to {1}:|{0} থেকে {1}:|{0} ते {1}:|{0} થી {1}:|{0} నుండి {1}:
+{n} se|{0} से|From {0}|{0} থেকে|{0} वरून|{0} થી|{0} నుండి
+Baaki trains screen par hain.|बाकी ट्रेनें स्क्रीन पर हैं।|The other trains are on the screen.|বাকি ট্রেন স্ক্রিনে আছে।|बाकीच्या गाड्या स्क्रीनवर आहेत.|બાકીની ટ્રેનો સ્ક્રીન પર છે.|మిగతా రైళ్లు స్క్రీన్<zn>పై ఉన్నాయి.
+Uske baad {T}, {n} ki taraf, {t}.|उसके बाद {0}, {1} की तरफ़, {2}।|After that {0}, towards {1}, at {2}.|তারপর {0}, {1} অভিমুখে, {2}।|त्यानंतर {0}, {1} कडे, {2}.|ત્યાર પછી {0}, {1} તરફ, {2}.|ఆ తర్వాత {0}, {1} వైపు, {2}.
+{T} {n} se {t} nikal chuki hai.|{0} {1} से {2} निकल चुकी है।|{0} left {1} at {2}.|{0} {1} থেকে {2} ছেড়ে গেছে।|{0} {1} वरून {2} निघून गेली आहे.|{0} {1} થી {2} નીકળી ગઈ છે.|{0} {1} నుండి {2} వెళ్ళిపోయింది.
+{n} se {T}, {t}, {n} ki taraf.|{0} से {1}, {2}, {3} की तरफ़।|From {0}, {1}, at {2}, towards {3}.|{0} থেকে {1}, {2}, {3} অভিমুখে।|{0} वरून {1}, {2}, {3} कडे.|{0} થી {1}, {2}, {3} તરફ.|{0} నుండి {1}, {2}, {3} వైపు.
+Late ho sakti hai, train kholkar live dekh lijiye.|लेट हो सकती है, ट्रेन खोलकर लाइव देख लीजिए।|It can be late, so open the train and check it live.|দেরি হতে পারে, ট্রেন খুলে লাইভ দেখে নিন।|उशीर होऊ शकतो, गाडी उघडून लाईव्ह पहा.|મોડી હોઈ શકે, ટ્રેન ખોલીને લાઇવ જોઈ લો.|ఆలస్యం కావచ్చు, రైలు తెరిచి లైవ్<zn>లో చూడండి.
+Pakka karne ke liye chuno.|पक्का करने के लिए चुनें।|Choose one to confirm.|নিশ্চিত করতে বেছে নিন।|खात्रीसाठी निवडा.|ખાતરી કરવા પસંદ કરો.|నిర్ధారించడానికి ఎంచుకోండి.
+Map khol diya hai.|मैप खोल दिया है।|The map is open.|ম্যাপ খুলে দিয়েছি।|नकाशा उघडला आहे.|નકશો ખોલી દીધો છે.|మ్యాప్ తెరిచాను.
+Yahan apni bhasha chuniye.|यहाँ अपनी भाषा चुनिए।|Choose your language here.|এখানে আপনার ভাষা বেছে নিন।|इथे तुमची भाषा निवडा.|અહીં તમારી ભાષા પસંદ કરો.|ఇక్కడ మీ భాషను ఎంచుకోండి.
+Yahan apna station chunkar alarm lagaiye.|यहाँ अपना स्टेशन चुनकर अलार्म लगाइए।|Choose your station here and set the alarm.|এখানে আপনার স্টেশন বেছে অ্যালার্ম দিন।|इथे तुमचे स्थानक निवडून अलार्म लावा.|અહીં તમારું સ્ટેશન પસંદ કરીને એલાર્મ મૂકો.|ఇక్కడ మీ స్టేషన్ ఎంచుకుని అలారం పెట్టండి.
+{T} cancel hai.|{0} कैंसिल है।|{0} is cancelled.|{0} বাতিল।|{0} रद्द आहे.|{0} રદ છે.|{0} రద్దయింది.
+Doosri train dekh lijiye.|दूसरी ट्रेन देख लीजिए।|Please look for another train.|অন্য ট্রেন দেখে নিন।|दुसरी गाडी पहा.|બીજી ટ્રેન જોઈ લો.|మరో రైలు చూసుకోండి.
+139 par pooch lijiye.|139 पर पूछ लीजिए।|Please ask on 139.|139 নম্বরে জেনে নিন।|139 वर विचारा.|139 પર પૂછી લો.|139 కి ఫోన్ చేసి అడగండి.
+Aapka station raaste me hai ya nahi, 139 par pooch lijiye.|आपका स्टेशन रास्ते में है या नहीं, 139 पर पूछ लीजिए।|Please ask on 139 if it still goes through your station.|আপনার স্টেশন পথে আছে কি না, 139 নম্বরে জেনে নিন।|तुमचे स्थानक मार्गात आहे की नाही, 139 वर विचारा.|તમારું સ્ટેશન રસ્તામાં છે કે નહીં, 139 પર પૂછી લો.|మీ స్టేషన్ దారిలో ఉందో లేదో 139 కి ఫోన్ చేసి అడగండి.
+Station par pooch lijiye.|स्टेशन पर पूछ लीजिए।|Please ask at the station.|স্টেশনে জেনে নিন।|स्थानकावर विचारा.|સ્ટેશન પર પૂછી લો.|స్టేషన్<zn>లో అడగండి.
+Station ke board par ek baar dekh lijiye.|स्टेशन के बोर्ड पर एक बार देख लीजिए।|Please check the board at the station once.|স্টেশনের বোর্ডে একবার দেখে নিন।|स्थानकाच्या बोर्डवर एकदा पहा.|સ્ટેશનના બોર્ડ પર એક વાર જોઈ લો.|స్టేషన్ బోర్డుపై ఒకసారి చూడండి.
+{n} se agli train {T}, {n} ki taraf, {t}.|{0} से अगली ट्रेन {1}, {2} की तरफ़, {3}।|The next train from {0} is {1}, towards {2}, at {3}.|{0} থেকে পরের ট্রেন {1}, {2} অভিমুখে, {3}।|{0} वरून पुढची गाडी {1}, {2} कडे, {3}.|{0} થી આગલી ટ્રેન {1}, {2} તરફ, {3}.|{0} నుండి తదుపరి రైలు {1}, {2} వైపు, {3}.
+Us time par train nahi hai.|उस समय पर ट्रेन नहीं है।|There is no train at that time.|ওই সময়ে ট্রেন নেই।|त्या वेळी गाडी नाही.|એ સમયે ટ્રેન નથી.|ఆ సమయంలో రైలు లేదు.
+Timetable ke hisaab se: {T} abhi chali nahi hai.|टाइमटेबल के हिसाब से, {0} अभी चली नहीं है।|By the timetable, {0} has not started yet.|টাইমটেবিল মতে, {0} এখনও ছাড়েনি।|वेळापत्रकानुसार, {0} अजून निघालेली नाही.|ટાઇમટેબલ મુજબ, {0} હજી ઊપડી નથી.|టైమ్<zn>టేబుల్ ప్రకారం, {0} ఇంకా బయలుదేరలేదు.
+Timetable ke hisaab se: {T} abhi {n} se aage nikal chuki hai.|टाइमटेबल के हिसाब से, {0} अभी {1} से आगे निकल चुकी है।|By the timetable, {0} has now passed {1}.|টাইমটেবিল মতে, {0} এখন {1} পেরিয়ে গেছে।|वेळापत्रकानुसार, {0} आत्ता {1} च्या पुढे गेली आहे.|ટાઇમટેબલ મુજબ, {0} હમણાં {1} થી આગળ નીકળી ગઈ છે.|టైమ్<zn>టేబుల్ ప్రకారం, {0} ఇప్పుడు {1} దాటింది.
+Timetable ke hisaab se: {T} abhi {n} station par khadi hai.|टाइमटेबल के हिसाब से, {0} अभी {1} स्टेशन पर खड़ी है।|By the timetable, {0} is now standing at {1} station.|টাইমটেবিল মতে, {0} এখন {1} স্টেশনে দাঁড়িয়ে আছে।|वेळापत्रकानुसार, {0} आत्ता {1} स्थानकावर उभी आहे.|ટાઇમટેબલ મુજબ, {0} હમણાં {1} સ્ટેશન પર ઊભી છે.|టైమ్<zn>టేబుల్ ప్రకారం, {0} ఇప్పుడు {1} స్టేషన్<zn>లో ఆగి ఉంది.
+Timetable ke hisaab se: {T} apni manzil {n} pahunch chuki hai.|टाइमटेबल के हिसाब से, {0} अपनी मंज़िल {1} पहुँच चुकी है।|By the timetable, {0} has reached its last station, {1}.|টাইমটেবিল মতে, {0} শেষ স্টেশন {1} পৌঁছে গেছে।|वेळापत्रकानुसार, {0} शेवटचे स्थानक {1} येथे पोहोचली आहे.|ટાઇમટેબલ મુજબ, {0} છેલ્લા સ્ટેશન {1} પહોંચી ગઈ છે.|టైమ్<zn>టేబుల్ ప్రకారం, {0} చివరి స్టేషన్ {1} చేరుకుంది.
