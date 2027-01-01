@@ -1,0 +1,145 @@
+index.html
+¤¤
+<i id="vver">v60</i>
+¤
+<i id="vver">v61</i>
+¤¤
+const V=60,
+¤
+const V=61,
+¤¤
+<b>RailJi v60</b>
+¤
+<b>RailJi v61</b>
+¤¤
+if(hi-lo>.4)km=Math.min(hi-.2,Math.max(lo+.2,km));if(v<5&&at!=null)
+¤
+if(hi-lo>.4)km=Math.min(hi-.2,Math.max(lo+.2,km));if(l.speedKmh===0&&l.status==='departed')return{km,c,v:0,st:1};if(v<5&&at!=null)
+¤¤
+function reck(t,l,D){const o=l.loc;if(o.c)return o;
+¤
+function reck(t,l,D){const o=l.loc.st&&now()-l.at>=10?{...l.loc,st:0}:l.loc;if(o.c||o.st)return o;
+¤¤
+return{k:'run',i,x:i+1,km:o.km,v:o.e?0:o.v,live:1}}
+¤
+return{k:'run',i,x:i+1,km:o.km,v:o.e?0:o.v,live:1,st:o.st}}
+¤¤
+T('pls',w.k==='halt'&&!(z.src==='gps'&&z.v>8)?'Ruki hai'
+¤
+T('pls',w.st||w.k==='halt'&&!(z.src==='gps'&&z.v>8)?'Ruki hai'
+¤¤
+$('n2').textContent=(w.k==='run'?'Next stop '
+¤
+$('n2').textContent=(w.st?'Ruki hai. ':'')+(w.k==='run'?'Next stop '
+¤¤
+(!(fx&&fx.g)&&E-now()<=15?'2-3 min pehle
+¤
+(!w.st&&!(fx&&fx.g)&&E-now()<=15?'2-3 min pehle
+¤¤
+<small style="font-weight:400">${b?`Next small
+¤
+<small style="font-weight:400">${w.st?'Ruki hai. ':''}${b?`Next small
+¤¤
+S.lv[k]={pn,pc,x:xs,
+¤
+const sn={...(pv&&pv.sn)};if(l&&l.isHalt===false&&l.stationCode&&l.status&&seen!=null&&sn[l.stationCode]==null)sn[l.stationCode]=seen+D*1440;
+ S.lv[k]={pn,pc,sn,x:xs,
+¤¤
+:ps&&!run?0:m;return`<div class="st sm
+¤
+:ps&&!run?0:m,sn=(S.lv[t.no+'-'+D]||{}).sn||{},kn=ps?ms.find(z=>z.km>=s.km&&sn[z.c]!=null):null,t0=D*1440+p.d+(a||0),pt=!kn?null:kn===s||sn[kn.c]<=t0?sn[kn.c]:t0+(sn[kn.c]-t0)*(s.km-p.km)/((kn.km-p.km)||1),lk=ms.reduce((v,z)=>z.km<s.km&&sn[z.c]!=null?sn[z.c]:v,0);return`<div class="st sm
+¤¤
+hm(ps&&run?Math.min(now(),D*1440+x+sh):x+sh)
+¤
+hm(pt!=null?pt:ps&&run?Math.min(now(),Math.max(lk,D*1440+x+sh)):x+sh)
+¤¤¤
+bhasha6.js
+¤¤
+
+Crossed {n}|
+¤
+
+Left {n}|{0} से चल चुकी है|Left {0}|{0} ছেড়ে গেছে|{0} वरून सुटली|{0} થી ઊપડી|{0} నుండి బయలుదేరింది
+Arrived at {n}|{0} पहुँच गई|Arrived at {0}|{0} পৌঁছে গেছে|{0} येथे पोहोचली|{0} પહોંચી ગઈ|{0} చేరుకుంది
+Arrived {c}.|{0} पर पहुँची।|Arrived {0}.|{0} এ পৌঁছেছে।|{0} ला पोहोचली.|{0} વાગ્યે પહોંચી.|{0} కి చేరుకుంది.
+Departs {c}.|{0} पर चलेगी।|Departs {0}.|{0} এ ছাড়বে।|{0} ला सुटेल.|{0} વાગ્યે ઊપડશે.|{0} కి బయలుదేరుతుంది.
+Last live {c}|आख़िरी लाइव {0}|Last live {0}|শেষ লাইভ {0}|शेवटचे लाइव्ह {0}|છેલ્લું લાઇવ {0}|చివరి లైవ్ {0}
+Last live data {c}|आख़िरी लाइव जानकारी {0}|Last live data {0}|শেষ লাইভ তথ্য {0}|शेवटची लाइव्ह माहिती {0}|છેલ્લી લાઇવ માહિતી {0}|చివరి లైవ్ సమాచారం {0}
+{x} km · Day {k}|{0} किमी · दिन {1}|{0} km · Day {1}|{0} কিমি · দিন {1}|{0} किमी · दिवस {1}|{0} કિમી · દિવસ {1}|{0} కి.మీ · రోజు {1}
+Next stop {n} {c}, {k} km. Not live, timetable|अगला ठहराव {0} {1}, {2} किमी। लाइव नहीं, टाइमटेबल|Next stop {0} {1}, {2} km. Not live, timetable|পরের থামা {0} {1}, {2} কিমি। লাইভ নয়, টাইমটেবিল|पुढचा थांबा {0} {1}, {2} किमी. लाइव्ह नाही, वेळापत्रक|આગલું રોકાણ {0} {1}, {2} કિમી. લાઇવ નહીં, ટાઇમટેબલ|తదుపరి ఆగే చోటు {0} {1}, {2} కి.మీ. లైవ్ కాదు, టైమ్<zn>టేబుల్
+Ruki hai.|रुकी है।|Stopped.|থেমে আছে।|थांबली आहे.|ઊભી છે.|ఆగి ఉంది.
+Crossed {n}|
+¤¤¤
+bh-bho.js
+¤¤
+
+Crossed {n}|
+¤
+
+Left {n}|{0} से खुल गइल
+Arrived at {n}|{0} पहुँच गइल
+Arrived {c}.|{0} पर पहुँचल।
+Departs {c}.|{0} पर खुली।
+Last live {c}|आखिरी लाइव {0}
+Last live data {c}|आखिरी लाइव जानकारी {0}
+{x} km · Day {k}|{0} किमी · दिन {1}
+Next stop {n} {c}, {k} km. Not live, timetable|अगिला ठहराव {0} {1}, {2} किमी। लाइव ना, टाइमटेबल
+Ruki hai.|रुकल बा।
+Crossed {n}|
+¤¤¤
+bh-mai.js
+¤¤
+
+Crossed {n}|
+¤
+
+Left {n}|{0} सँ खुजि गेल
+Arrived at {n}|{0} पहुँचि गेल
+Arrived {c}.|{0} पर पहुँचल।
+Departs {c}.|{0} पर खुजत।
+Last live {c}|अंतिम लाइव {0}
+Last live data {c}|अंतिम लाइव जानकारी {0}
+{x} km · Day {k}|{0} किमी · दिन {1}
+Next stop {n} {c}, {k} km. Not live, timetable|अगिला ठहराव {0} {1}, {2} किमी। लाइव नहि, टाइमटेबल
+Ruki hai.|रुकल अछि।
+Crossed {n}|
+¤¤¤
+bh-ta.js
+¤¤
+
+Crossed {n}|
+¤
+
+Left {n}|{0} இலிருந்து புறப்பட்டது
+Arrived at {n}|{0} வந்துவிட்டது
+Arrived {c}.|{0} க்கு வந்தது.
+Departs {c}.|{0} க்கு புறப்படும்.
+Last live {c}|கடைசி நேரலை {0}
+Last live data {c}|கடைசி நேரலை தகவல் {0}
+{x} km · Day {k}|{0} கி.மீ · நாள் {1}
+Next stop {n} {c}, {k} km. Not live, timetable|அடுத்த நிறுத்தம் {0} {1}, {2} கி.மீ. நேரலை அல்ல, அட்டவணை
+Ruki hai.|நிற்கிறது.
+Crossed {n}|
+¤¤¤
+bh-ml.js
+¤¤
+
+Crossed {n}|
+¤
+
+Left {n}|{0} വിട്ടു
+Arrived at {n}|{0} എത്തി
+Arrived {c}.|{0} ന് എത്തി.
+Departs {c}.|{0} ന് പുറപ്പെടും.
+Last live {c}|അവസാന ലൈവ് {0}
+Last live data {c}|അവസാന ലൈവ് വിവരം {0}
+{x} km · Day {k}|{0} കി.മീ · ദിവസം {1}
+Next stop {n} {c}, {k} km. Not live, timetable|അടുത്ത സ്റ്റോപ്പ് {0} {1}, {2} കി.മീ. ലൈവ് അല്ല, ടൈംടേബിൾ
+Ruki hai.|നിർത്തിയിരിക്കുന്നു.
+Crossed {n}|
+¤¤¤
+sw.js
+¤¤
+const V='rs61'
+¤
+const V='rs62'
