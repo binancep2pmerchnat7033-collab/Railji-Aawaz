@@ -1,0 +1,366 @@
+index.html
+¤¤
+<i id="vver">v59</i>
+¤
+<i id="vver">v60</i>
+¤¤
+const V=59,
+¤
+const V=60,
+¤¤
+<b>RailJi v59</b>
+¤
+<b>RailJi v60</b>
+¤¤
+:root:lang(hi) .nb>div:first-child b[lang]+b{display:none!important}
+¤
+:root:lang(hi) .nb>div:first-child b[lang]+b,:root:lang(bho) .nb>div:first-child b[lang]+b,:root:lang(mai) .nb>div:first-child b[lang]+b,:root:lang(ta) .nb>div:first-child b[lang]:first-child,:root:lang(ml) .nb>div:first-child b[lang]:first-child{display:none!important}
+¤¤
+<script src="bhasha6.js"></script>
+¤
+§<script>try{const l=JSON.parse(localStorage.getItem('railsaathi')||'{}').ui;if(/^(bho|mai|ta|ml)$/.test(l))document.write('<script src="bh-'+l+'.js"><\/script>')}catch{}</script>
+¤¤
+<option value="ml">മലയാളം</option>
+¤
+<option value="ta">தமிழ்</option>§
+¤¤
+"inLanguage":["hi","en","bn","mr","gu","te"]
+¤
+"inLanguage":["hi","en","bho","mai","bn","mr","gu","te","ta","ml"]
+¤¤
+&&!fixOf(t,D).y?Math.max(0,v):dl(t,D)};
+¤
+&&!fixOf(t,D).y?(x?Math.max(0,v):v<-180?0:v):dl(t,D)};
+// how many minutes before its time the train is at its next stop; 0 when it is late or on time
+const erl=w=>{if(dl(t,D)>0)return 0;const v=dlS(w.x,w.k==='before'||w.k==='halt'?1:0);return v<=-2?-v:0};
+¤¤
+(fut&&dlS(i,x)>0?`<small class="late">${hm(v+dlS(i,x))}</small>`:past&&P&&P[x]>0?
+¤
+(fut&&dlS(i,x)>0?`<small class="late">${hm(v+dlS(i,x))}</small>`:fut&&dlS(i,x)<0?`<small style="color:#137a43">${hm(v+dlS(i,x))}</small>`:past&&P&&P[x]<0&&P[x]>-180?`<small style="color:#137a43">${hm(v+P[x])}</small>`:past&&P&&P[x]>0?
+¤¤
+$('dv').textContent=m?du(m)+' late':'On timetable';
+ const lateT=m?du(m)+' late':'On time';
+¤
+const ea=erl(w);$('dv').textContent=m?du(m)+' late':ea?du(ea)+' early':'On timetable';
+ const lateT=m?du(m)+' late':ea?du(ea)+' early':'On time';
+¤¤
+T('plr',z.src==='tt'&&!late?'–':late>=1?du(late)+' late':'Time par')
+¤
+T('plr',z.src==='tt'&&!late?'–':late>=1?du(late)+' late':erl(w)?du(erl(w))+' early':'Time par')
+¤¤
+x=legTime(t,i,s.km);return`<div class="st sm${ps?' p':''}"><div>${run&&!ps?hm(now()+ahead(t,w,s.km,m)):hm(x+(ps&&!run?0:m))}</div>
+¤
+x=legTime(t,i,s.km),P=(S.lv[t.no+'-'+D]||{}).ds,a=P&&P[i]?P[i][1]:null,b=P&&P[i+1]?P[i+1][0]:null,sh=ps&&a!=null&&b!=null?a+(b-a)*(s.km-p.km)/((q.km-p.km)||1):ps&&!run?0:m;return`<div class="st sm${ps?' p':''}"><div>${run&&!ps?hm(now()+ahead(t,w,s.km,m)):hm(ps&&run?Math.min(now(),D*1440+x+sh):x+sh)}</div>
+¤¤
+// ---- six languages
+const LGS=[['hi','हिंदी'],['en','English'],['bn','বাংলা'],['mr','मराठी'],['gu','ગુજરાતી'],['te','తెలుగు'],['','Hinglish']],LG=S.ui||'';
+¤
+// ---- ten languages. Bhojpuri and Maithili are spoken and heard with the phone's Hindi voice, because phones have none of their own
+const LGS=[['hi','हिंदी'],['en','English'],['bho','भोजपुरी'],['mai','मैथिली'],['bn','বাংলা'],['mr','मराठी'],['gu','ગુજરાતી'],['te','తెలుగు'],['ta','தமிழ்'],['ml','മലയാളം'],['','Hinglish']],LG=S.ui||'',vg=l=>l==='bho'||l==='mai'?'hi':l,VG=vg(LG);
+¤¤
+const Li=['hi','en','bn','mr','gu','te'].indexOf(LG);if(Li<0||!window.BH6)return
+¤
+const XT=window.BHX&&BHX[LG],Li=XT?0:['hi','en','bn','mr','gu','te'].indexOf(LG);if(Li<0||!(XT||window.BH6))return
+¤¤
+te:['రోజులు','గంటలు','నిమిషాలు']}[LG];
+ const PT
+¤
+te:['రోజులు','గంటలు','నిమిషాలు'],bho:['दिन','घंटा','मिनट'],mai:['दिन','घंटा','मिनट'],ta:['நாள்','மணி நேரம்','நிமிடம்'],ml:['ദിവസം','മണിക്കൂർ','മിനിറ്റ്']}[LG];
+ const PT
+¤¤
+te:['రాత్రి','ఉదయం','మధ్యాహ్నం','సాయంత్రం']}[LG]
+¤
+te:['రాత్రి','ఉదయం','మధ్యాహ్నం','సాయంత్రం'],bho:['रात','सबेरे','दुपहरिया','साँझ'],mai:['राति','भोर','दुपहर','साँझ'],ta:['இரவு','காலை','மதியம்','மாலை'],ml:['രാത്രി','രാവിലെ','ഉച്ചയ്ക്ക്','വൈകുന്നേരം']}[LG]
+¤¤
+gu:' વાગ્યે',te:' కి'}[LG]||''
+¤
+gu:' વાગ્યે',te:' కి',bho:' बजे',mai:' बजे',ta:' மணிக்கு',ml:' മണിക്ക്'}[LG]||''
+¤¤
+te:['ఈరోజు','రేపు']}[LG]
+¤
+te:['ఈరోజు','రేపు'],bho:['आज','काल्ह'],mai:['आइ','काल्हि'],ta:['இன்று','நாளை'],ml:['ഇന്ന്','നാളെ']}[LG]
+¤¤
+te:'నిన్న'}[LG]
+¤
+te:'నిన్న',bho:'बीतल काल्ह',mai:'बीतल काल्हि',ta:'நேற்று',ml:'ഇന്നലെ'}[LG]
+¤¤
+const loc=LG+'-IN',WD
+¤
+const loc=VG+'-IN',WD
+¤¤
+const dv=LG==='hi'||LG==='mr',
+¤
+const dv=VG==='hi'||LG==='mr',
+¤¤
+:nsp(v).replace(/[A-Za-z]+/g,w=>bw(LG,w)||w);
+¤
+:nsp(v).replace(/[A-Za-z]+/g,w=>bw(VG,w)||w);
+¤¤
+const tn=v=>{if(SAY&&(LG==='en'||window.BOL&&BOL[LG]))return sw(v)
+¤
+const tn=v=>{if(SAY&&(LG==='en'||window.BOL&&BOL[VG]))return sw(v)
+¤¤
+if(!c)return x;if(SAY&&(LG==='en'||window.BOL&&BOL[LG]))return sw(x)
+¤
+if(!c)return x;if(SAY&&(LG==='en'||window.BOL&&BOL[VG]))return sw(x)
+¤¤
+h===1?' గంటకు':' గంటలకు'}[LG]
+¤
+h===1?' గంటకు':' గంటలకు',bho:M?` बज के ${M} मिनट पर`:' बजे',mai:M?` बाजि कऽ ${M} मिनट पर`:' बजे',ta:M?` மணி ${M} நிமிடத்திற்கு`:' மணிக்கு',ml:M?` മണി ${M} മിനിറ്റിന്`:' മണിക്ക്'}[LG]
+¤¤
+return H+(M?':'+mm:'')+AF};
+¤
+return H+(M?':'+mm:'')+(LG==='ml'&&M?' ന്':AF)};
+¤¤
+ // the small word after a length of time joins it, as people say it
+
+¤
+ // Tamil and Malayalam join the small word to the name before it: சென்னை இல் is said சென்னையில்
+ const TJ=(w,e)=>{ // e: 0 in, 1 from, 2 to, 3 object
+  const E=[['ில்','ிலிருந்து','ுக்கு','ை'],['யில்','யிலிருந்து','க்கு','யை'],['வில்','விலிருந்து','வுக்கு','வை']];if(w.endsWith('ம்'))return w.slice(0,-2)+'த்'+['தில்','திலிருந்து','துக்கு','தை'][e];if(/[^்]டு$/.test(w))return w.slice(0,-1)+'்டு'.slice(0,2)+E[0][e];if(/்$/.test(w))return w.slice(0,-1)+E[0][e];if(/ு$/.test(w))return w.slice(0,-1)+E[0][e];return w+(/[ிீைேெஇஈஐஏ]$/.test(w)?E[1]:E[2])[e]};
+ const MC={'ൻ':'ന','ൺ':'ണ','ർ':'ര','ൽ':'ല','ൾ':'ള'},MJ=(w,e)=>{const X=['ൽ','ൽ നിന്ന്','ലേക്ക്','ലാണ്'][e];if(w.endsWith('മണിക്കൂർ'))return w.slice(0,-1)+'റി'+X;if(w.endsWith('ം'))return w.slice(0,-1)+['ത്ത്','ത്തു നിന്ന്','ത്തേക്ക്','ത്താണ്'][e];const c=MC[w.at(-1)];if(c)return w.slice(0,-1)+c+'ി'+X;if(w.endsWith('്'))return w.slice(0,-1)+'ി'+X;return w+(/[ുൂോൊൗ]$/.test(w)?'വി':'യി')+X};
+ const jn2=s=>LG==='ta'?s.replace(/([\u0b80-\u0bff]*[\u0b85-\u0bcd]) (இலிருந்து|இல்|க்கு|ஐ)(?![\u0b80-\u0bff])/g,(m,w,e)=>TJ(w,['இல்','இலிருந்து','க்கு','ஐ'].indexOf(e))).replace(/([\u0b80-\u0bff]*[\u0b85-\u0bcd]) ஐக் /g,(m,w)=>TJ(w,3)+'க் '):LG==='ml'?s.replace(/([\u0d00-\u0d7f\u200c]*[\u0d02-\u0d7f]) (?:([ൽഇ]ൽ|ൽ) നിന്ന്|(ലേക്ക്)|(ലാണ്)|(ഇൽ|ൽ))(?![\u0d00-\u0d7f])/g,(m,w,a,b,c)=>MJ(w,a?1:b?2:c?3:0)):s;
+§
+¤¤
+for(const l of BH6.split('\n'))
+¤
+for(const l of (XT||BH6).split('\n'))
+¤¤
+gu:'કિમી',te:'కి.మీ.'}[LG]
+¤
+gu:'કિમી',te:'కి.మీ.',bho:'किमी',mai:'किमी',ta:'கி.மீ.',ml:'കി.മീ.'}[LG]
+¤¤
+if(r==null)r=s;else if(LG==='te'&&!SAY&&s.length<34)
+¤
+if(r==null)r=s;else if(XT&&!dv)r=jn2(r);if(!SAY&&s.length<34&&LG==='ta')r=r.replace(/(\d+) மணி நேரம் (\d+) நிமிடம்/,'$1ம $2நி').replace(/மணி நேரம்/,'மணி').replace(/நிமிடம்/,'நிமி');else if(!SAY&&s.length<34&&LG==='ml')r=r.replace(/(\d+) ദിവസം (\d+) മണിക്കൂർ/,'$1 ദിവ $2മ').replace(/(\d+) മണിക്കൂർ (\d+) മിനിറ്റ്/,'$1മ $2മി').replace(/മണിക്കൂർ/,'മണി').replace(/മിനിറ്റ്/,'മിനി');else if(LG==='te'&&!SAY&&s.length<34)
+¤¤
+if(['bn','gu','mr','te'].includes(LG)){const e=document.createElement('script');e.src='bol-'+LG+'.js';document.head.append(e)}
+¤
+for(const l of new Set([LG,S.vl]))if(['bn','gu','mr','te','ta','ml'].includes(l)&&(l===LG||l==='ta'||l==='ml')){const e=document.createElement('script');e.src='bol-'+l+'.js';document.head.append(e)}
+ const own=(x,g)=>{SAY=true;try{return g(x)}finally{SAY=false}};
+¤¤
+return{t,say,go,org:e=>
+¤
+return{t,say,go,nms:x=>own(x,nm),tns:x=>own(x,tn),org:e=>
+¤¤
+S.ui=b.dataset.lang;S.vl=S.ui||'hi';
+¤
+S.ui=b.dataset.lang;S.vl=vg(S.ui)||'hi';
+¤¤
+gu:'gu',te:'te'}[S.ui]||'en')+'-IN'
+¤
+gu:'gu',te:'te',ta:'ta',ml:'ml',bho:'hi',mai:'hi'}[S.ui]||'en')+'-IN'
+¤¤
+let ROM='';const D2V
+¤
+let ROM='',OWN='';const D2V
+¤¤
+if(A.native){try{SY.cancel();let P=cut(s,'hi')
+¤
+if(A.native){try{SY.cancel();if(OWN){const u=mk(s,'hi');u.en=rom;u.own=OWN;u.lc=VG;OWN='';if(then)u.onend=()=>setTimeout(then,250);window.__u=[u];SY.speak(u);return}let P=cut(s,'hi')
+¤¤
+const talk=(s,then)=>{ROM=last&&last[1]===s?last[0]:'';
+¤
+// which words and which voice: the person's own language when this phone can speak it, else Hindi
+const lcSay=(hi,own)=>{TL='';if(!own)return hi;if(A.native)return VG==='hi'?own:hi;if(!voiceOf(VG))return hi;TL=VG;return own};
+§OWN=A.native&&window.APKV>=31&&VG!=='hi'&&last&&last[1]===s&&last[2]||'';
+¤¤
+TL='';if(LG&&LG!=='hi'&&TR.say&&!A.native&&voiceOf(LG)){TL=LG;const f=told
+¤
+let own='';if(LG&&LG!=='hi'&&TR.say){const f=told
+¤¤
+:r.a[0];sp=TR.say(f)}last=[r.a[0],sp];
+¤
+:r.a[0];own=TR.say(f);sp=lcSay(sp,own)}else TL='';last=[r.a[0],sp,own];
+¤¤
+window.BOLO=(a,b)=>{
+¤
+window.BOLO=(a,b,own)=>{
+¤¤
+TL='';let s=a[1];if(LG&&LG!=='hi'&&TR.say&&!A.native&&voiceOf(LG)){TL=LG;s=TR.say(a[0])}last=[a[0],s];
+¤
+if(own===undefined)own=LG&&LG!=='hi'&&TR.say?TR.say(a[0]):'';const s=lcSay(a[1],own);last=[a[0],s,own];
+¤¤
+const toks0=s=>indic(s)
+¤
+// ---- a question said in Tamil or Malayalam, put into the plain words the app listens for. Names come from the same word list the voice reads
+const DR=(()=>{const P=(s)=>s.split(';').map(x=>{const i=x.lastIndexOf('=');return[x.slice(0,i).split(','),x.slice(i+1)]});
+ const fo=w=>w.normalize('NFC').replace(/[\u200b-\u200d]/g,'').replace(/ൻ/g,'ന').replace(/ൺ/g,'ണ').replace(/ർ/g,'ര').replace(/ൽ/g,'ല').replace(/ൾ/g,'ള').replace(/ൿ/g,'ക').replace(/ற்ற/g,'ட').replace(/റ്റ/g,'ട').replace(/ന്റ/g,'നട').replace(/[்്ாാஃ]/g,'').replace(/ீ/g,'ி').replace(/ூ/g,'ு').replace(/ே/g,'ெ').replace(/ோ/g,'ொ').replace(/ௌ/g,'வு').replace(/ീ/g,'ി').replace(/ൂ/g,'ു').replace(/േ/g,'െ').replace(/ോ/g,'ൊ').replace(/ൗ/g,'വു').replace(/ം/g,'മ').replace(/[நண]/g,'ன').replace(/ണ/g,'ന').replace(/[ளழ]/g,'ல').replace(/[ളഴ]/g,'ല').replace(/ற/g,'ர').replace(/റ/g,'ര').replace(/[ஸஷஶ]/g,'ச').replace(/[ശഷ]/g,'സ').replace(/ഖ/g,'ക').replace(/ഘ/g,'ഗ').replace(/ഛ/g,'ച').replace(/ഝ/g,'ജ').replace(/ഠ/g,'ട').replace(/ഢ/g,'ഡ').replace(/ഥ/g,'ത').replace(/ധ/g,'ദ').replace(/ഫ/g,'പ').replace(/ഭ/g,'ബ').replace(/ஆ/g,'அ').replace(/ஈ/g,'இ').replace(/ஊ/g,'உ').replace(/ஏ/g,'எ').replace(/ஓ/g,'ஒ').replace(/ആ/g,'അ').replace(/ഈ/g,'ഇ').replace(/ഊ/g,'ഉ').replace(/ഏ/g,'എ').replace(/ഓ/g,'ഒ').replace(/([^\u0bbe-\u0bcd\u0d3e-\u0d4d])\1+/g,'$1');
+ const W={ta:P('எங்கே,எங்க,எங்கு,எங்கேயிருக்கு=kahan hai;எங்கிருந்து=kahan se;இருக்கிறது,இருக்கு,இருக்கா,உள்ளது,உள்ளன=hai;இருக்கிறேன்,இருக்கேன்=hoon;எப்போது,எப்போ,எப்பொழுது,எப்ப=kab;தாமதம்,தாமதமா,தாமதமாக,லேட்,லேட்டா,லேட்டு=late;எவ்வளவு,எவ்ளோ=kitni;எத்தனை=kitne;மணிக்கு,மணி=baje;நடைமேடை,பிளாட்பார்ம்,பிளாட்ஃபார்ம்,ப்ளாட்ஃபார்ம்=platform;கடைசி,இறுதி=aakhri;முதல்,முதலாவது=pehli;அடுத்த,அடுத்து=agli;ரயில்,ரெயில்,ரயிலு,ட்ரெயின்,டிரெயின்,ட்ரைன்,வண்டி,ரயில்கள்,தொடர்வண்டி=train;போக,போகணும்,போகனும்,போணும்,போகும்,போற,செல்ல,செல்லும்,செல்லணும்,போகவேண்டும்=jana hai;வேண்டும்,வேணும்=;க்கு=jana;இருந்து=se;நான்=main;எனக்கு=mujhe;இன்று,இன்னைக்கு,இன்றைக்கு=aaj;நாளை,நாளைக்கு=kal;இங்கே,இங்க=yahan;இங்கிருந்து=yahan se;எந்த,என்ன=kaun si;நிலையம்,ஸ்டேஷன்,ரயில்நிலையம்=station;சேரும்,போய்ச்சேரும்,அடையும்=pahunchegi;வரும்,வருது,வந்து=aayegi;புறப்படும்,கிளம்பும்=chalegi;நிற்குமா,நிக்குமா,நிற்கும்=rukti hai;நேரம்,டைம்=time;கட்டணம்,விலை=kiraya;டிக்கெட்=ticket;எண்,நம்பர்=number;ரத்து,கேன்சல்=cancel;விரைவில்,சீக்கிரம்,வேகமான=sabse jaldi;அலாரம்=alarm;வரைபடம்,மேப்=map;மொழி=bhasha;நன்றி=dhanyavad;வணக்கம்=namaste;உதவி=madad;காப்பாற்று,காப்பாற்றுங்கள்=bachao;அருகில்,பக்கத்தில்=paas ka;ஆம்,ஆமாம்,ஆமா=haan;இல்லை,வேண்டாம்,வேணாம்=nahi;வீடு,வீட்டுக்கு,வீட்டிற்கு=ghar jana hai;காலை=subah;மாலை=shaam;இரவு=raat;தினமும்=roz;நிறுத்தம்=station;உள்ள=;சொல்லுங்கள்,சொல்லு,சொல்=batao;எக்ஸ்பிரஸ்,எக்ஸ்ப்ரஸ்=express;இல்=par;தில்லி,டில்லி,டெல்லி,டெல்கி=delhi;மெட்ராஸ்=chennai;பம்பாய்=mumbai;திருச்சி=tiruchirappalli;தஞ்சை=thanjavur;கோவை=coimbatore;நெல்லை=tirunelveli;பாண்டிச்சேரி=puducherry;பாலக்காடு=palakkad;திருச்சூர்=thrissur;டு=se'),
+ ml:P('എവിടെ,എവിടെയാണ്,എവിടെയാ,എവിടാ=kahan hai;ആണ്,ഉണ്ട്,ഉണ്ടോ,ആണോ=hai;എപ്പോൾ,എപ്പോഴാണ്,എപ്പോ,എപ്പോഴാ,എപ്പോഴാണു=kab;വൈകി,വൈകും,വൈകുമോ,വൈകിയാണ്,ലേറ്റ്,ലേറ്റാണ്,ലേറ്റാണോ,താമസം=late;എത്ര=kitni;മണിക്ക്,മണി=baje;പ്ലാറ്റ്ഫോം,പ്ലാറ്റ്ഫോമിൽ=platform;അവസാന,അവസാനത്തെ=aakhri;ആദ്യ,ആദ്യത്തെ=pehli;അടുത്ത=agli;ട്രെയിൻ,ട്രെയിനുകൾ,തീവണ്ടി,വണ്ടി,ട്രെയിനിൽ,ട്രയിൻ=train;പോകണം,പോണം,പോവണം,പോകാൻ,പോവാൻ,പോകേണ്ടത്,പോകുന്ന,പോകും=jana hai;വേണം=;ലേക്ക്,ക്ക്=jana;നിന്ന്,നിന്നും=se;ഞാൻ=main;എനിക്ക്=mujhe;ഇന്ന്=aaj;നാളെ=kal;ഇവിടെ=yahan;ഏത്,ഏതാണ്,ഏതാ=kaun si;സ്റ്റേഷൻ,സ്റ്റേഷനിൽ=station;എത്തും,എത്തുന്നത്,എത്തുക,എത്തുമോ=pahunchegi;വരും,വരുന്നത്=aayegi;പുറപ്പെടും,പുറപ്പെടുന്നത്=chalegi;നിർത്തുമോ,നിർത്തും,നിർത്തുന്നുണ്ടോ=rukti hai;സമയം=time;നിരക്ക്,ചാർജ്=kiraya;ടിക്കറ്റ്=ticket;നമ്പർ=number;റദ്ദാക്കി,റദ്ദാക്കിയോ,ക്യാൻസൽ=cancel;വേഗം,പെട്ടെന്ന്=sabse jaldi;അലാറം=alarm;മാപ്പ്=map;ഭാഷ=bhasha;നന്ദി=dhanyavad;നമസ്കാരം=namaste;സഹായം,സഹായിക്കൂ=madad;രക്ഷിക്കൂ,രക്ഷിക്കണേ=bachao;അടുത്തുള്ള=paas ka;അതെ=haan;അല്ല,വേണ്ട,ഇല്ല=nahi;വീട്,വീട്ടിൽ,വീട്ടിലേക്ക്=ghar jana hai;രാവിലെ=subah;വൈകുന്നേരം=shaam;രാത്രി=raat;ദിവസവും=roz;പറയൂ,പറ=batao;എക്സ്പ്രസ്,എക്സ്പ്രസ്സ്=express;ലാണ്=par hoon;മദ്രാസ്=chennai;ഡൽഹി,ദില്ലി=delhi;ബോംബെ=mumbai;കൊച്ചി=ernakulam;കാലിക്കറ്റ്=kozhikode;തിരുവനന്തപുരം=thiruvananthapuram;പാലക്കാട്=palakkad;തൃശ്ശൂർ,തൃശൂർ=thrissur;ടു=se')};
+ const SF={ta:[['த்திலிருந்து|த்துலேர்ந்து','ம்','se'],['(?:யி|வி|ி)லிருந்து|யிலேர்ந்து|ிலேர்ந்து','','se'],['த்துக்கு|த்திற்கு','ம்','jana'],['வுக்கு|விற்கு|யிற்கு|ுக்கு|ிற்கு|க்கு','','jana'],['த்தில்|த்துல','ம்','par'],['யில்|வில்|ில்|யில|ுல','','par'],['க்கான|ின்','','']],
+  ml:[['ത്തിൽനിന്ന്|ത്തുനിന്ന്|ത്തിൽനിന്നും|ത്തുനിന്നും','ം','se'],['യിൽനിന്ന്|ിൽനിന്ന്|യിൽനിന്നും|ിൽനിന്നും','','se'],['ത്തിലേക്ക്|ത്തേക്ക്|ത്തേയ്ക്ക്','ം','jana'],['യിലേക്ക്|വിലേക്ക്|ിലേക്ക്|ലേക്ക്|േക്ക്|യിലേയ്ക്ക്|ിലേയ്ക്ക്','','jana'],['യ്ക്ക്|ക്ക്|ിന്','','jana'],['ത്തിലാണ്|ത്താണ്','ം','par hoon'],['യിലാണ്|വിലാണ്|ിലാണ്|ലാണ്','','par hoon'],['ത്തിൽ|ത്ത്|ത്തു','ം','par'],['യിൽ|വിൽ|ിൽ','','par'],['ിന്റെ|യുടെ','','']]};
+ const IX={},ix=l=>{if(IX[l])return IX[l];const m=new Map();for(const[a,b]of W[l])for(const w of a)m.set(fo(w),b);if(!window.BOL||!BOL[l])return m;const S=new Map();for(const x of BOL[l].split('|')){const i=x.indexOf(' '),e=x.slice(0,i),v=x.slice(i+1);if(e.length>2&&!v.includes(' ')){const k=fo(v);if(!m.has(k)&&!S.has(k))S.set(k,e)}}return IX[l]={get:k=>m.get(k)??S.get(k),sf:SF[l].map(([r,a,o])=>[new RegExp('^(.{2,}?)(?:'+r.normalize('NFC')+')$'),a,o])}};
+ const word=(l,w)=>{const d=ix(l);let r=d.get(fo(w));if(r!=null)return r;for(const[re,a,o]of d.sf||[]){const m=w.match(re);if(!m)continue;for(const s of[m[1]+a,m[1]+'ு',m[1].replace(/ട്ട$/,'ട'),m[1].replace(/ட்ட$/,'டு')]){r=d.get(fo(s));if(r)return r+' '+o}if(o)return m[1]+' '+o}return w};
+ return s=>{if(!/[\u0b80-\u0bff\u0d00-\u0d7f]/.test(s))return s;const l=/[\u0b80-\u0bff]/.test(s)?'ta':'ml';
+  return s.normalize('NFC').replace(/[\u200b-\u200d]/g,'').replace(/[?.,!'"“”]/g,' ').trim().split(/\s+/).map(w=>/[\u0b80-\u0bff\u0d00-\u0d7f]/.test(w)?word(l,w):w).join(' ').replace(/ +/g,' ').replace(/\bpar (se|jana)\b/g,'$1').replace(/\b(hai|jana|se|par) \1\b/g,'$1').replace(/\bkitni baje\b/g,'kitne baje').replace(/\bkahan hai (hai|jana|se)\b/g,(m,x)=>x==='hai'?'kahan hai':'kahan '+x).replace(/\bjana jana hai\b/,'jana hai').trim()}})();window.__dr=window.DR=DR;
+const toks0=s=>indic(DR(s))
+¤¤
+const sure=s=>{const q=parse(s);
+¤
+const sure=s=>{s=DR(s);const q=parse(s);
+¤¤
+const pscore=s=>{const q=parse(s),
+¤
+const pscore=s=>{s=DR(s);const q=parse(s),
+¤¤
+const nameSt=async(r,txts)=>{
+¤
+§txts=txts.map(DR);
+¤¤
+if(window.SOS&&SOS.hit(s))
+¤
+const d=DR(s);if(window.SOS&&(SOS.hit(s)||SOS.hit(d)))
+¤¤
+if(BT.act(s))return;$('va')
+¤
+if(BT.act(d))return;$('va')
+¤¤
+return show(BT.go(s))}
+¤
+return show(BT.go(d))}
+¤¤
+ALT.t=x;ALT.l=[...all].slice(-14);
+¤
+ALT.t=DR(x);ALT.l=[...all].slice(-14).map(DR);
+¤¤
+ALT.t=y;ALT.l=heard.slice();
+¤
+ALT.t=DR(y);ALT.l=heard.map(DR);
+¤¤
+TATA:tatanagar,jamshedpur,टाटानगर,जमशेदपुर')
+¤
+TATA:tatanagar,jamshedpur,टाटानगर,जमशेदपुर;TVC:thiruvananthapuram,trivandrum,तिरुवनंतपुरम,त्रिवेंद्रम;ERS:ernakulam,kochi,cochin,एर्नाकुलम,कोच्चि,कोचीन;MS:egmore,एग्मोर,एगमोर;SA:salem,सेलम;CLT:kozhikode,calicut,कोझिकोड,कालीकट;TPJ:tiruchirappalli,trichy,त्रिची,तिरुचिरापल्ली;TCR:thrissur,trichur,त्रिशूर;CBE:coimbatore,कोयंबटूर;PGT:palakkad,palghat,पालक्काड')
+¤¤
+const pg=(h,a)=>{vclose();location.hash=h;last=a;talk(a[1])};
+¤
+const pg=(h,a)=>{vclose();location.hash=h;const o=LG&&LG!=='hi'&&TR.say?TR.say(a[0]):'',s=lcSay(a[1],o);last=[a[0],s,o];talk(s)};
+¤¤
+<b>${m>0?du(m)+' late':'Time par'}</b><span>${w.x<t.s.length
+¤
+<b>${m>0?du(m)+' late':erl(w)?du(erl(w))+' early':'Time par'}</b><span>${w.x<t.s.length
+¤¤
+
+.wd{display:flex;gap:3px;margin-top:8px}
+¤
+
+:root:lang(ta) #fdb b+small,:root:lang(ml) #fdb b+small{display:none}:root:lang(ta) #fdb .wk button{font-size:13px}:root:lang(ta) .wd i,:root:lang(ml) .wd i{font-size:10.5px!important;letter-spacing:-.5px}.wd{display:flex;gap:3px;margin-top:8px}
+¤¤
+esc(fm(3+i,{weekday:'short'}))}</button>`
+¤
+esc(fm(3+i,{weekday:S.ui==='ml'?'narrow':'short'}))}</button>`
+¤¤
+$('vq').textContent='Ek pal…'
+¤
+$('vq').textContent=TR.t('Ek pal…')
+¤¤
+$('vq').textContent=vauto?'':'Ek pal…'
+¤
+$('vq').textContent=vauto?'':TR.t('Ek pal…')
+¤¤
+$('vq').textContent='Mic dabao aur bolo'
+¤
+$('vq').textContent=TR.t('Mic dabakar bolo')
+¤¤
+$('vq').textContent=vauto?'':slot==='o'?'Sirf naam bolo: kahan se?':slot==='d'?'Sirf naam bolo: kahan jana hai?':'Bolo, main sun raha hoon'
+¤
+$('vq').textContent=vauto?'':TR.t(slot==='o'?'Sirf naam bolo: kahan se?':slot==='d'?'Sirf naam bolo: kahan jana hai?':'Bolo, main sun raha hoon')
+¤¤
+$('vq').textContent=slot==='o'?'Sirf naam bolo: kahan se?':slot==='d'?'Sirf naam bolo: kahan jana hai?':'Bolo, main sun raha hoon'
+¤
+$('vq').textContent=TR.t(slot==='o'?'Sirf naam bolo: kahan se?':slot==='d'?'Sirf naam bolo: kahan jana hai?':'Bolo, main sun raha hoon')
+¤¤
+const hm=m=>{const t=((Math.round(m)%1440)+1440)%1440;return String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0')};
+ Z.tick=
+¤
+const hm=m=>{const t=((Math.round(m)%1440)+1440)%1440;return String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0')};
+ // the same line in the person's own language: O has its sentences and names
+ const O=P.o,od=x=>{const h=(x.match(/(\d+) घंट/)||[])[1],m=(x.match(/(\d+) मिनट/)||[])[1];return(h?(m?O.w.hm:O.w.h):O.w.m).replace('{h}',h||'').replace('{m}',m||'0').replace(/^1 (hour|minute)s/,'1 $1').replace(/ 1 minutes/,' 1 minute')},
+  own=(k,a,tt)=>{if(!O)return'';let x=O.w[k];for(const q in a){const v=String(a[q]);x=x.replace('{'+q+'}',q==='T'?O.t:q==='n'||q==='p'?O.n[v]||v:q==='m'?od(v):q==='l'?(v===W.ok?O.w.ok:O.w.lt.replace('{d}',od(v))):q==='q'?(v===W.lv0?O.w.lv0:O.w.tt0):v)}return(tt?O.w.tt:'')+x};
+ Z.tick=
+¤¤
+const f=(k,o)=>{let x=W[k];for(
+¤
+let fk='',fa={};const f=(k,o)=>{fk=k;fa=o;let x=W[k];for(
+¤¤
+if(Z.last&&(sg!==Z.sg||now-Z.la>15))Z.last='';
+  const say=(t,p)=>{t=live||p===9?t:W.tt+t;Z.last=t;Z.sg=sg;Z.la=now;E.push({t,p:p===9?1:p})}
+¤
+if(Z.last&&(sg!==Z.sg||now-Z.la>15))Z.last=Z.ol='';
+  const say=(t,p)=>{const o=own(fk,fa,!live&&p!==9);t=live||p===9?t:W.tt+t;Z.last=t;Z.ol=o;Z.sg=sg;Z.la=now;E.push({t,o,p:p===9?1:p})}
+¤¤
+else say(W.s0,9)}
+¤
+else say(f('s0',{}),9)}
+¤¤
+:h===0?f('ng',C(0,1)):f('nt',C(j,0));
+
+¤
+:h===0?f('ng',C(0,1)):f('nt',C(j,0));Z.on=own(fk,fa);
+
+¤¤
+Z.note+='\n'+f('nf',{n:s[F][0],c:hm(ex(F,0))});return E}
+¤
+{Z.note+='\n'+f('nf',{n:s[F][0],c:hm(ex(F,0))});if(O)Z.on+='\n'+own(fk,fa)}return E}
+¤¤
+late:dl(x,o.D),w:TW,live:g,
+¤
+late:dl(x,o.D),w:TW,o:LG&&LG!=='hi'&&window.TWL&&TWL[LG]&&TR.say?{l:VG,w:TWL[LG],t:VG==='hi'?h(tc(x.nm)):TR.tns(tc(x.nm)),n:Object.fromEntries(x.s.map(s=>[h(nmH(s.c)),VG==='hi'?h(nmH(s.c)):TR.nms(N[s.c].e)]))}:undefined,live:g,
+¤¤
+TK.last=z.last;if(E.length)TK.hold=TK.hold.slice(-1);for(const e of E){TK.hold.push(e.t);if(e.p===3){TK.hold.push(e.t);
+¤
+TK.last=z.ol||z.last;if(E.length)TK.hold=TK.hold.slice(-1);for(const e of E){TK.hold.push(e);if(e.p===3){TK.hold.push(e);
+¤¤
+TK.note=z.note;
+
+¤
+TK.note=z.on||z.note;TK.hn=z.note;
+
+¤¤
+const s=TK.hold.join(' ');TK.hold=[];BOLO([s,s],null)}
+¤
+const s=TK.hold.map(e=>e.t).join(' '),o=TK.hold.map(e=>e.o).join(' ').trim();TK.hold=[];BOLO([s,s],null,o)}
+¤¤
+const s=TK.note;if(s)BOLO([s,s],null)}
+¤
+const s=TK.hn||TK.note;if(s)BOLO([s,s],null,TK.hn&&TK.note!==TK.hn?TK.note:'')}
+¤¤¤
+sw.js
+¤¤
+const V='rs60'
+¤
+const V='rs61'
+¤¤
+caches.open(V).then(c=>c.addAll(F.map(f=>new Request(f,{cache:'no-cache'}))))))
+¤
+caches.open(V).then(c=>c.addAll(F.map(f=>new Request(f,{cache:'no-cache'}))).then(async()=>{for(const k of await caches.keys())if(k!==V)for(const q of await(await caches.open(k)).keys()){const p=new URL(q.url).pathname;if(/^\/(bh|bol)-\w+\.js$/.test(p)&&!F.includes(p))await c.add(new Request(p,{cache:'no-cache'})).catch(()=>{})}}))))
+¤¤¤
+bol-hi.js
+¤¤
+|dd द|
+¤
+|dd दीन|
+¤¤¤
+bol-mr.js
+¤¤
+|dd द|
+¤
+|dd दीन|
+¤¤¤
+bol-bn.js
+¤¤
+|dd দ|
+¤
+|dd দীন|
+¤¤¤
+bol-gu.js
+¤¤
+|dd દ|
+¤
+|dd દીન|
+¤¤¤
+bol-te.js
+¤¤
+|dd ద|
+¤
+|dd దీన్|
