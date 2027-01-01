@@ -1,0 +1,162 @@
+index.html
+¤¤
+// ---- "Track karo": tells by voice where the train is until the chosen station. The same rules run in the Android service (Trip.java)
+const Safar=P=>{const s=P.s,W=P.w,B=P.D*1440,F=P.f,T=P.t,Z={ab:false,km:null,v:0,late:P.late||0,src:'',at:0,done:false,said:{},sl:null,li:-1,go:false,p0:null,off:0,note:''};
+ const hav=(a,b,c,d)=>{const p=Math.PI/180,x=Math.pow(Math.sin((c-a)*p/2),2)+Math.cos(a*p)*Math.cos(c*p)*Math.pow(Math.sin((d-b)*p/2),2);return 12742*Math.asin(Math.sqrt(x))};
+ const dur=m=>{m=Math.max(1,Math.round(m));const h=Math.floor(m/60),i=m%60;return h?(i?W.hm:W.h).replace('{h}',h).replace('{m}',i):W.m.replace('{m}',i)};
+ const lt=()=>Z.late<5?W.ok:W.lt.replace('{d}',dur(Z.late));
+ const f=(k,o)=>{let x=W[k];for(const q in o)x=x.replace('{'+q+'}',o[q]);return x};
+ Z.fix=(la,lo,v,acc,now)=>{if(acc>600)return;let b=null;for(let i=1;i<s.length;i++){const p=s[i-1],q=s[i];if(!p[1]||!q[1])continue;const a=hav(la,lo,p[1],p[2]),c=hav(la,lo,q[1],q[2]),L=hav(p[1],p[2],q[1],q[2]),x=a+c-L;if(!b||x<b.x)b={x,i,ok:a+c<=Math.max(L*1.25,q[3]-p[3])+4,km:a<.8?p[3]:c<.8?q[3]:p[3]+a/(a+c)*(q[3]-p[3])}}
+  if(!b||!b.ok){if(!Z.off)Z.off=now;if(now-Z.off>10){Z.ab=false;Z.p0=null}return}
+  let i=0;while(i+1<s.length&&s[i+1][3]<=b.km+.01)i++;const p=s[i],q=s[i+1];let sch=q?p[5]+(b.km-p[3])/((q[3]-p[3])||1)*(q[4]-p[5]):p[4];if(b.km-p[3]<.8)sch=Math.min(Math.max(now-B,p[4]),p[5]);const late=now-B-sch;if(late>1440||late<-180)return;
+  Z.off=0;const o=Z.p0;if(!o||now-o.t>30||b.km<o.k-4||b.km-o.k>(now-o.t)/60*190+3)Z.p0={k:b.km,t:now,k0:b.km,t0:now};else{const m=b.km-o.k0,h=(now-o.t0)/60;if(!Z.ab&&m>=1.5&&h>=1/60&&m/h>10&&m/h<190)Z.ab=true;if(v<0&&now-o.t>.2)v=Math.max(0,(b.km-o.k)/(now-o.t)*60);else if(v<0)v=Z.v;if(now-o.t>.2){o.k=b.km;o.t=now}if(!Z.ab&&now-o.t0>6){o.k0=b.km;o.t0=now}}
+  Z.gk=b.km;Z.gl=late;Z.gv=Math.max(0,v);Z.gt=now;if(Z.ab){Z.km=b.km;Z.v=Z.gv;Z.late=Math.max(0,Math.round(late));Z.src='gps';Z.at=now}};
+ Z.net=(km,v,late,at)=>{if(Z.src==='gps'&&at<Z.at+3)return;if(Z.src==='net'&&at<=Z.at)return;Z.km=km;Z.v=v;Z.late=Math.max(0,Math.round(late));Z.src='net';Z.at=at};
+ const pos=now=>{if(Z.km!=null&&now-Z.at<(Z.src==='gps'?5:20)){let x=Z.km;if(Z.v>=5){let i=0;while(i<s.length&&s[i][3]<=x+.5)i++;const c=i<s.length?s[i][3]-(Z.src==='gps'?.3:1):1e9;x=Math.min(Math.max(x,c),x+Z.v*Math.max(0,Math.min(8,now-Z.at))/60)}return{x,live:true}}
+  const n=now-B-Z.late;if(n<=s[0][5])return{x:s[0][3],pre:n<s[0][5]};for(let i=1;i<s.length;i++){if(n<s[i][4])return{x:s[i-1][3]+(n-s[i-1][5])/((s[i][4]-s[i-1][5])||1)*(s[i][3]-s[i-1][3])};if(n<=s[i][5])return{x:s[i][3]}}return{x:s[s.length-1][3]}};
+ Z.tick=now=>{const E=[];if(Z.done)return E;const o=pos(now),x=o.x,live=!!o.live,say=(t,p)=>E.push({t:live||p===9?t:W.tt+t,p:p===9?1:p});let i=0;while(i+1<s.length&&s[i+1][3]<=x+.8)i++;const j=Math.min(i+1,s.length-1),eta=k=>Math.max(1,B+s[k][4]+Z.late-now),bef=x<s[F][3]-.8||F===0&&B+s[0][5]+Z.late>now&&(!live||x<.8),hop=(k)=>k===0?Math.max(1,B+s[0][5]+Z.late-now):eta(k);
+  if(!Z.go){Z.go=true;Z.st=now;Z.sl=Z.late;Z.li=i;if(live)say(f('s1',{T:P.nm,n:s[i][0],l:lt()}),1);else say(W.s0,9)}
+  if(live&&!Z.wl){Z.li=x>s[i][3]+1?i:i-1;Z.sl=Z.late}Z.wl=live;const calm=!live&&now-Z.st<3;
+  const once=(k,L,m)=>{let hit=0;for(const q of L)if(m<=q&&!Z.said[k+q]){hit=q}if(!hit)return 0;for(const q of L)if(q>=hit)Z.said[k+q]=1;return hit};
+  if(bef){const m=hop(F);if(calm);else if(once('f',[60,30,10,4],m))say(f(F===0?'fg':'fr',{T:P.nm,n:s[F][0],m:dur(m)}),2),Z.li=i;else if(live&&Math.abs(Z.late-Z.sl)>=15){say(f('ch',{T:P.nm,l:lt()}),2);Z.sl=Z.late;for(const q of[60,30,10,4])if(m>q+3)delete Z.said['f'+q]}else if(live&&i>Z.li&&x>s[i][3]+1){Z.li=i;if(m<=120||now-(Z.sb||0)>=45){Z.sb=now;say(f('bl',{T:P.nm,p:s[i][0],n:s[F][0],m:dur(m)}),1)}}if(m<=60)Z.sl=Z.late}
+  else{if(!Z.said.at){Z.said.at=1;if(live&&Math.abs(x-s[F][3])<1.5&&!Z.ab)say(f('at',{T:P.nm,n:s[F][0]}),2)}
+   const m=eta(T),K=s[T][3]-x,R=K<=.8;if(live){if(m>35)delete Z.said.d30;if(m>12&&K>8)delete Z.said.d7}
+   if(calm);else if(R&&live||!live&&now>=B+s[T][4]+Z.late+5){say(f(live?'end':'endt',{n:s[T][0]}),live?2:9);Z.done=true}
+   else if(!R&&(m<=7||live&&K<=5)&&!Z.said.d7){Z.said.d7=Z.said.d30=1;say(f('d7',{n:s[T][0]}),3)}
+   else if(!R&&m<=30&&!Z.said.d30){Z.said.d30=1;say(f('d30',{n:s[T][0],m:dur(m)}),2);Z.li=i}
+   else if(live&&i>Z.li&&x>s[i][3]+1&&j<=T){Z.li=i;say(f('lv',{p:s[i][0],n:s[j][0],k:Math.max(1,Math.round(s[j][3]-x)),m:dur(eta(j))}),1);if(s[j][3]-x<8)Z.said['n'+j]=1}
+   else if(live&&j<T&&s[j][3]-x<=3&&s[j][3]-x>.8&&s[j][3]-s[i][3]>=8&&!Z.said['n'+j]){Z.said['n'+j]=1;say(f('nx',{n:s[j][0]}),1)}
+   else if(live&&Math.abs(Z.late-Z.sl)>=20){say(f('ch',{T:P.nm,l:lt()}),1);Z.sl=Z.late}}
+  const k=bef?F:Z.done?T:Math.min(j,T),t=Math.round(((B+(k===0?s[0][5]:s[k][4])+Z.late)%1440+1440)%1440);Z.note=f(Z.done?'nd':'nt',{n:s[k][0],c:String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0'),l:lt(),q:live?W.lv0:W.tt0});return E};
+ return Z};
+
+¤
+// ---- "Track karo": tells by voice where the train is until the chosen station. The same rules run in the Android service (Trip.java).
+// The place follows the same rule as the screen: a stop is reached at its own expected time, and left only when the news says so
+const Safar=P=>{const s=P.s,W=P.w,B=P.D*1440,F=P.f,T=P.t,N1=s.length-1,Z={ab:false,km:null,h:-1,R:null,v:0,late:P.late||0,src:'',at:0,done:false,said:{},sl:null,li:-1,go:false,p0:null,off:0,note:'',last:'',sg:'',la:0};
+ const hav=(a,b,c,d)=>{const p=Math.PI/180,x=Math.pow(Math.sin((c-a)*p/2),2)+Math.cos(a*p)*Math.cos(c*p)*Math.pow(Math.sin((d-b)*p/2),2);return 12742*Math.asin(Math.sqrt(x))};
+ const dur=m=>{m=Math.max(1,Math.round(m));const h=Math.floor(m/60),i=m%60;return h?(i?W.hm:W.h).replace('{h}',h).replace('{m}',i):W.m.replace('{m}',i)};
+ const lt=l=>l<1?W.ok:W.lt.replace('{d}',dur(l));
+ const f=(k,o)=>{let x=W[k];for(const q in o)x=x.replace('{'+q+'}',o[q]);return x};
+ // when stop i is reached (x 0) or left (x 1): its own expected time, else the timetable and the delay
+ const ex=(i,x)=>{const d=Z.src==='net'&&Z.R&&Z.R[i]?Z.R[i][x]:null;return B+(x?s[i][5]:s[i][4])+(d==null?Z.late:d)},dly=(i,x)=>Math.max(0,Math.round(ex(i,x)-B-(x?s[i][5]:s[i][4])));
+ Z.fix=(la,lo,v,acc,now)=>{if(acc>600)return;const rr=v>=15?.3:.8;let b=null;for(let i=1;i<s.length;i++){const p=s[i-1],q=s[i];if(!p[1]||!q[1])continue;const a=hav(la,lo,p[1],p[2]),c=hav(la,lo,q[1],q[2]),L=hav(p[1],p[2],q[1],q[2]),x=a+c-L;if(!b||x<b.x)b={x,i,ok:a+c<=Math.max(L*1.25,q[3]-p[3])+4,km:a<rr?p[3]:c<rr?q[3]:p[3]+a/(a+c)*(q[3]-p[3])}}
+  if(!b||!b.ok){if(!Z.off)Z.off=now;if(now-Z.off>10){Z.ab=false;Z.p0=null}return}
+  let i=0;while(i+1<s.length&&s[i+1][3]<=b.km+.01)i++;const p=s[i],q=s[i+1];let sch=q?p[5]+(b.km-p[3])/((q[3]-p[3])||1)*(q[4]-p[5]):p[4];if(b.km-p[3]<.8)sch=Math.min(Math.max(now-B,p[4]),p[5]);const late=now-B-sch;if(late>1440||late<-180)return;
+  Z.off=0;const o=Z.p0;if(!o||now-o.t>30||b.km<o.k-4||b.km-o.k>(now-o.t)/60*190+3)Z.p0={k:b.km,t:now,k0:b.km,t0:now};else{const m=b.km-o.k0,h=(now-o.t0)/60;if(!Z.ab&&m>=1.5&&h>=1/60&&m/h>10&&m/h<190)Z.ab=true;if(v<0&&now-o.t>.2)v=Math.max(0,(b.km-o.k)/(now-o.t)*60);else if(v<0)v=Z.v;if(now-o.t>.2){o.k=b.km;o.t=now}if(!Z.ab&&now-o.t0>6){o.k0=b.km;o.t0=now}}
+  Z.gk=b.km;Z.gl=late;Z.gv=Math.max(0,v);Z.gt=now;if(Z.ab){Z.km=b.km;Z.h=-1;Z.v=Z.gv;Z.late=Math.max(0,Math.round(late));Z.src='gps';Z.at=now}};
+ // news from the internet: the kilometre, the stop it stands at (or -1), and how late every stop is [arrival, departure]
+ Z.net=(km,v,late,at,h,R)=>{if(Z.src==='gps'&&at<Z.at+3)return;if(Z.src==='net'&&at<Z.at)return;Z.km=km;Z.v=v;Z.late=Math.max(0,Math.round(late));Z.src='net';Z.at=at;Z.h=h==null?-1:h;Z.R=R||null};
+ // the place: x km, i the stop it is at or has left, h the stop it stands at or -1, est when the clock says it has come but the news does not yet
+ const at=(x,h,o)=>{let i=h;if(h<0){i=0;while(i+1<=N1&&s[i+1][3]<=x+.05)i++}return{x,h,i,...o}};
+ const pos=now=>{
+  if(Z.src==='gps'&&now-Z.at<5){let x=Z.km,h=s.findIndex(q=>Math.abs(q[3]-x)<(Z.v<15?.8:.3));if(h<0&&Z.v>=5){const q=s.find(q=>q[3]>x+.5);x=Math.min(Math.max(x,(q?q[3]:1e9)-.9),x+Z.v*Math.max(0,now-Z.at)/60)}return at(h<0?x:s[h][3],h,{live:1})}
+  if(Z.src==='net'&&now-Z.at<45){if(Z.h>=0)return at(s[Z.h][3],Z.h,{live:1});const x=Z.km,j=s.findIndex(q=>q[3]>x+.1);if(j<0)return at(s[N1][3],N1,{live:1});const q=s[j],e=ex(j,0);
+   if(e>Z.at){if(now>=e)return at(q[3],j,{live:1,est:1});return at(x+Math.max(0,q[3]-.3-x)*Math.min(1,Math.max(0,now-Z.at)/(e-Z.at)),-1,{live:1})}
+   return at(Z.v<5?x:Math.min(Math.max(x,q[3]-1),x+Z.v*Math.max(0,Math.min(8,now-Z.at))/60),-1,{live:1})}
+  const n=now-B-Z.late;if(n<=s[0][5])return at(s[0][3],0);for(let i=1;i<=N1;i++){if(n<s[i][4])return at(s[i-1][3]+(n-s[i-1][5])/((s[i][4]-s[i-1][5])||1)*(s[i][3]-s[i-1][3])*.999,-1);if(n<=s[i][5])return at(s[i][3],i)}return at(s[N1][3],N1)};
+ Z.pos=pos;
+ const hm=m=>{const t=((Math.round(m)%1440)+1440)%1440;return String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0')};
+ Z.tick=now=>{const E=[];if(Z.done)return E;const o=pos(now),x=o.x,i=o.i,h=o.h,live=!!o.live,est=!!o.est,j=Math.min(i+1,N1),sg=h+'/'+i+(est?'e':'');
+  // an old line never stays once the train is somewhere else
+  if(Z.last&&(sg!==Z.sg||now-Z.la>15))Z.last='';
+  const say=(t,p)=>{t=live||p===9?t:W.tt+t;Z.last=t;Z.sg=sg;Z.la=now;E.push({t,p:p===9?1:p})},eta=(k,y)=>Math.max(1,ex(k,y||0)-now),bef=i<F||F===0&&h===0&&ex(0,1)>now,toF=()=>F===0?eta(0,1):eta(F);
+  const cur=h>=0&&h<N1?dly(h,1):h>=0?dly(h,0):Z.src==='gps'&&live?Z.late:dly(j,0);
+  if(!Z.go){Z.go=true;Z.st=now;Z.sl=Z.late;Z.li=i;const q=h>=0?h:s[j][3]-x<x-s[i][3]?j:i;if(live)say(f('s1',{T:P.nm,n:s[q][0],l:lt(cur)}),1);else say(W.s0,9)}
+  if(live&&!Z.wl){Z.li=h>=0?i-1:i;Z.sl=Z.late}Z.wl=live;const calm=!live&&now-Z.st<3,gone=live&&h<0&&i>Z.li&&!Z.said['v'+i]&&x>s[i][3]+(Z.src==='gps'?Math.min(1,.4*(s[j][3]-s[i][3])):0);
+  const once=(k,L,m)=>{let hit=0;for(const q of L)if(m<=q&&!Z.said[k+q]){hit=q}if(!hit)return 0;for(const q of L)if(q>=hit)Z.said[k+q]=1;return hit};
+  if(bef){const m=toF();if(calm);else if(once('f',[60,30,10,4],m)){say(f(F===0?'fg':'fr',{T:P.nm,n:s[F][0],m:dur(m)}),2);if(h<0)Z.li=i}else if(live&&Math.abs(Z.late-Z.sl)>=15){say(f('ch',{T:P.nm,l:lt(Z.late)}),2);Z.sl=Z.late;for(const q of[60,30,10,4])if(m>q+3)delete Z.said['f'+q]}else if(gone&&F>0){Z.li=i;Z.said['v'+i]=1;if(m<=120||now-(Z.sb||0)>=45){Z.sb=now;say(f('bl',{T:P.nm,p:s[i][0],n:s[F][0],m:dur(m)}),1)}}if(m<=60)Z.sl=Z.late}
+  else{ // at the boarding stop: said only while the train really stands there, and as a guess until the news confirms it
+   if(live&&!Z.ab&&h===F&&i===F&&F<T){if(!est&&!Z.said.at){Z.said.at=Z.said.ae=1;say(f('at',{T:P.nm,n:s[F][0]}),2)}else if(est&&!Z.said.ae){Z.said.ae=1;say(f('ae',{T:P.nm,n:s[F][0]}),2)}}
+   const m=eta(T),K=s[T][3]-x,R=i>=T;if(live){if(m>35)delete Z.said.d30;if(m>12&&K>8)delete Z.said.d7}
+   if(calm);else if(R&&live&&!est){say(f('end',{n:s[T][0]}),2);Z.done=true}
+   else if(!live&&now>=ex(T,0)+5||est&&R&&now>=ex(T,0)+15){say(f(live?'ende':'endt',{n:s[T][0]}),live?2:9);Z.done=true}
+   else if((R||m<=7||live&&K<=5)&&!Z.said.d7){Z.said.d7=Z.said.d30=1;say(f('d7',{n:s[T][0]}),3)}
+   else if(!R&&m<=30&&!Z.said.d30){Z.said.d30=1;say(f('d30',{n:s[T][0],m:dur(m)}),2);if(h<0)Z.li=i}
+   else if(gone&&j<=T){Z.li=i;Z.said['v'+i]=1;say(f('lv',{p:s[i][0],n:s[j][0],k:Math.max(1,Math.round(s[j][3]-x)),m:dur(eta(j))}),1);if(s[j][3]-x<8)Z.said['n'+j]=1}
+   else if(live&&h<0&&j<T&&s[j][3]-x<=3&&s[j][3]-s[i][3]>=8&&!Z.said['n'+j]){Z.said['n'+j]=1;say(f('nx',{n:s[j][0]}),1)}
+   else if(live&&Math.abs(Z.late-Z.sl)>=20){say(f('ch',{T:P.nm,l:lt(Z.late)}),1);Z.sl=Z.late}}
+  // the line that is always true now: where it stands, or the stop ahead
+  const q=live?W.lv0:W.tt0,C=(k,y)=>({n:s[k][0],c:hm(ex(k,y)),l:lt(dly(k,y)),q});
+  Z.note=Z.done?f('nd',{n:s[T][0]}):h>=0&&!(h===0&&!live)?est?f('ne',C(h,0)):h<N1?f(now>ex(h,1)+3&&Z.src!=='gps'?'nl':'nh',C(h,1)):f('nd',{n:s[h][0]}):h===0?f('ng',C(0,1)):f('nt',C(j,0));
+  if(!Z.done&&bef&&i<F&&!(h<0&&j===F))Z.note+='\n'+f('nf',{n:s[F][0],c:hm(ex(F,0))});return E};
+ return Z};
+
+¤¤
+"nt":"{n} {c}, {l} ({q})",
+¤
+"nh":"{n} पर खड़ी है, {c} पर चलेगी, {l} ({q})","nl":"आख़िरी ख़बर: {n} पर थी, {c} पर चलना था ({q})","ne":"{n} पहुँचने का समय हो गया, {l} ({q})","ng":"{n} से {c} पर चलेगी, {l} ({q})","nf":"{n} {c} पर पहुँचेगी","ae":"{T} के {n} पहुँचने का समय हो गया है। पक्की ख़बर अभी आनी है।","ende":"{n} आ गया होगा। स्टेशन का बोर्ड देख लीजिए।","nt":"अगला स्टेशन {n} {c}, {l} ({q})",
+¤¤
+g=c?{km:c.km,v:c.v,late:c.late,at:c.at}:l&&l.loc&&now()-l.at<15?{km:l.loc.km,v:l.loc.v||0,late:l.dm||0,at:l.at}:null;
+¤
+g=c&&!(l&&l.loc&&l.at>c.at+1)?{km:c.km,v:c.v,late:c.late,at:c.at,h:-1}:tkNews(x,l),old=A.safar&&!(window.APKV>=30);let F0=TK.on?TK.f:0;
+ // an older app on the phone knows only one kilometre: it gets the place shown on this screen, and no boarding stop that is already behind
+ if(old&&g&&TK.on){const w=where(x,o.D);g.km=w.km;g.v=w.k==='run'?w.v||0:0;g.at=now();if(w.k==='halt'?w.i>F0:w.k==='run'&&w.i>=F0)F0=w.k==='halt'?w.i:0}
+¤¤
+f:TK.on?TK.f:0,t:TK.on?TK.t:x.s.length-1,say:
+¤
+f:F0,t:TK.on?TK.t:x.s.length-1,say:
+¤¤
+s.km,s.a,s.d,nmH(s.c)])}};
+¤
+s.km,s.a,s.d,nmH(s.c),s.c])}};
+¤¤
+const tkPlan=()=>{
+¤
+const tkNews=(x,l)=>l&&l.loc&&now()-l.at<45?{km:l.loc.km,v:l.loc.v||0,late:l.dm||0,at:l.at,h:l.loc.c?x.s.findIndex(s=>s.c===l.loc.c):-1,r:l.ds&&l.ds.length===x.s.length?l.ds:null}:null;
+§
+¤¤
+if(g){TK.z.net(g.km,g.v,g.late,g.at);TK.nl=now()+10}
+¤
+if(g)TK.z.net(g.km,g.v,g.late,g.at,g.h,g.r);TK.nl=now()+(g?1.5:0);
+¤¤
+z.net(c.km,c.v,c.late,c.at)});if(LV()&&now()>=TK.nl&&!crOk(no,d)){const m=d*1440+by(no).s[TK.f].a+z.late-now();TK.nl=now()+(m>120?60:m>30?20:10);fetchLive(no,d).then(()=>{const l=S.lv[no+'-'+d];if(t.no===no&&D===d){t=by(no);fill()}if(l&&l.loc&&TK.z===z)z.net(l.loc.km,l.loc.v||0,l.dm||0,l.at)}).catch(()=>{})}}
+¤
+z.net(c.km,c.v,c.late,c.at)});const l=S.lv[no+'-'+d],g=tkNews(by(no),l);if(g&&g.at>=z.at&&!crOk(no,d))z.net(g.km,g.v,g.late,g.at,g.h,g.r);
+  if(LV()&&now()>=TK.nl&&!crOk(no,d)){const m=d*1440+by(no).s[TK.f].a+z.late-now(),ev=l&&l.loc&&lvEv(by(no),l,d);if(!l||now()-l.got>=(m>120?20:m>30?8:5)||ev&&l.at<ev.at&&now()>=ev.at+.8&&now()-l.got>=1.5){TK.nl=now()+1.5;fetchLive(no,d).then(()=>{const l=S.lv[no+'-'+d],g=tkNews(by(no),l);if(t.no===no&&D===d){t=by(no);fill()}if(g&&TK.z===z)z.net(g.km,g.v,g.late,g.at,g.h,g.r)}).catch(()=>{})}}}
+¤¤
+for(const e of z.tick(now())){TK.last=e.t;TK.hold.push(e.t);
+¤
+const E=z.tick(now());TK.last=z.last;if(E.length)TK.hold=TK.hold.slice(-1);for(const e of E){TK.hold.push(e.t);
+¤¤
+T('tkp',mine?TK.last||TK.note||'Train dhoondh raha hai…':
+¤
+T('tkp',mine?[TK.note,TK.last].filter(Boolean).join('\n')||'Train dhoondh raha hai…':
+¤¤
+const s=TK.last||TK.note;if(s)BOLO([s,s],null)};$('nt')
+¤
+const s=TK.note;if(s)BOLO([s,s],null)};$('nt')
+¤¤
+<style>.tr .gk{
+¤
+<style>#tkp{white-space:pre-line}.tr .gk{
+¤¤
+if(o.km>=s[L].km-.6)return{k:'done'
+¤
+if(o.km>=s[L].km-(o.g||o.y?.6:.05))return{k:'done'
+¤¤
+const q=t.s.find(s=>s.km>o.km+.5);return{...o,km:
+¤
+const q=t.s.find(s=>s.km>o.km+.1);return{...o,km:
+¤¤
+if(o.km<.8&&n<b+s[0].d)return{k:'before'
+¤
+if(o.km<(o.g||o.y?.8:.1)&&n<b+s[0].d)return{k:'before'
+¤¤
+const V=58,
+¤
+const V=59,
+¤¤
+RailJi v58
+¤
+RailJi v59
+¤¤
+<i id="vver">v58</i>
+¤
+<i id="vver">v59</i>
+¤¤¤
+sw.js
+¤¤
+'rs59'
+¤
+'rs60'
