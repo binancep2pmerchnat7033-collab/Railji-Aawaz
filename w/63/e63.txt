@@ -14,6 +14,8 @@ Raaste me hai|रास्ते में है|On the way|পথে আছে
 Pahunch chuki|पहुँच चुकी|Has arrived|পৌঁছে গেছে|पोहोचली|પહોંચી ગઈ|చేరుకుంది
 Abhi nikli nahi|अभी निकली नहीं|Not left yet|এখনও ছাড়েনি|अजून सुटली नाही|હજી ઊપડી નથી|ఇంకా బయలుదేరలేదు
 Is tareekh ko ye train nahi chalti.|इस तारीख़ को यह ट्रेन नहीं चलती।|This train does not run on that date.|এই তারিখে এই ট্রেন চলে না।|या तारखेला ही गाडी धावत नाही.|આ તારીખે આ ટ્રેન ચાલતી નથી.|ఈ తేదీన ఈ రైలు నడవదు.
+Aapki wali train khol di. Doosri tareekh ke liye upar wala button dabao.|आपकी वाली ट्रेन खोल दी। दूसरी तारीख़ के लिए ऊपर वाला बटन दबाओ।|Your train is open. For another date press the button above.|আপনার ট্রেনটি খোলা হলো। অন্য তারিখের জন্য উপরের বোতাম চাপুন।|तुमची गाडी उघडली. दुसऱ्या तारखेसाठी वरचे बटण दाबा.|તમારી ટ્રેન ખોલી દીધી. બીજી તારીખ માટે ઉપરનું બટન દબાવો.|మీ రైలు తెరిచాం. వేరే తేదీ కోసం పైన ఉన్న బటన్ నొక్కండి.
+Aapki train|आपकी ट्रेन|Your train|আপনার ট্রেন|तुमची गाडी|તમારી ટ્રેન|మీ రైలు
 Day {k}|दिन {0}|Day {0}|দিন {0}|दिवस {0}|દિવસ {0}|రోజు {0}
 Crossed {n}|
 ¤¤¤
@@ -33,6 +35,8 @@ Raaste me hai|रास्ता में बा
 Pahunch chuki|पहुँच गइल
 Abhi nikli nahi|अभी निकलल नइखे
 Is tareekh ko ye train nahi chalti.|एह तारीख के ई ट्रेन ना चलेले।
+Aapki wali train khol di. Doosri tareekh ke liye upar wala button dabao.|राउर वाली ट्रेन खोल दिहनी। दोसर तारीख खातिर ऊपर वाला बटन दबाईं।
+Aapki train|राउर ट्रेन
 Day {k}|दिन {0}
 Crossed {n}|
 ¤¤¤
@@ -52,6 +56,8 @@ Raaste me hai|रस्ता मे अछि
 Pahunch chuki|पहुँचि गेल
 Abhi nikli nahi|एखन निकलल नहि
 Is tareekh ko ye train nahi chalti.|एहि तारीख केँ ई ट्रेन नहि चलैत अछि।
+Aapki wali train khol di. Doosri tareekh ke liye upar wala button dabao.|अहाँ वला ट्रेन खोलि देल। दोसर तारीख लेल ऊपरका बटन दबाउ।
+Aapki train|अहाँक ट्रेन
 Day {k}|दिन {0}
 Crossed {n}|
 ¤¤¤
@@ -71,6 +77,8 @@ Raaste me hai|வழியில் உள்ளது
 Pahunch chuki|சென்றடைந்தது
 Abhi nikli nahi|இன்னும் புறப்படவில்லை
 Is tareekh ko ye train nahi chalti.|இந்தத் தேதியில் இந்த ரயில் இயங்காது.
+Aapki wali train khol di. Doosri tareekh ke liye upar wala button dabao.|உங்கள் ரயில் திறக்கப்பட்டது. வேறு தேதிக்கு மேலே உள்ள பொத்தானை அழுத்துங்கள்.
+Aapki train|உங்கள் ரயில்
 Day {k}|நாள் {0}
 Crossed {n}|
 ¤¤¤
@@ -90,6 +98,8 @@ Raaste me hai|വഴിയിലാണ്
 Pahunch chuki|എത്തിക്കഴിഞ്ഞു
 Abhi nikli nahi|ഇതുവരെ പുറപ്പെട്ടിട്ടില്ല
 Is tareekh ko ye train nahi chalti.|ഈ തീയതിയിൽ ഈ ട്രെയിൻ ഓടില്ല.
+Aapki wali train khol di. Doosri tareekh ke liye upar wala button dabao.|നിങ്ങളുടെ ട്രെയിൻ തുറന്നു. മറ്റൊരു തീയതിക്ക് മുകളിലെ ബട്ടൺ അമർത്തൂ.
+Aapki train|നിങ്ങളുടെ ട്രെയിൻ
 Day {k}|ദിവസം {0}
 Crossed {n}|
 ¤¤¤
@@ -135,10 +145,13 @@ const DT={run:x=>{const b=x*1440,l=S.lv[t.no+'-'+x],n=now(),w=where(t,x);if(w.k=
  L(){const d=today(),p=[],f=[];for(let x=d-1;x>d-6&&p.length<4;x--)if(runs(t,x)&&(x===D||x*1440+end(t)+dl(t,x)>now()-1440))p.unshift(x);for(let x=d;x<d+15&&f.length<3;x++)if(runs(t,x))f.push(x);const a=[...p,...f];if(!a.includes(D))a.push(D);return a.sort((m,n)=>m-n)},
  tag(i){const s=t.s[i],g=x=>Math.floor((x.d??x.a)/1440),a=Math.floor((i?s.a:s.d)/1440),p=i?g(t.s[i-1]):-1;return end(t)>=1440&&a!==p?`<em class="dday"><u>Day ${a+1}</u><span>${ds(D+a)}</span></em>`:''},
  btn(){const b=$('rdb'),h=`<b>${DT.name(D)||ds(D)}</b><svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round"/></svg>`;if(b.dataset.h!==h){b.dataset.h=h;b.innerHTML=h}},
- list(){const k=DT.on(),d=today();$('p-run').innerHTML=`<div class="r sb"><h2 id="rdh">Kis tareekh wali train?</h2><button data-x>Done</button></div><p class="m">${k>1?`Is number ki ${k} trains abhi raaste me hain. Apni wali chuno.`:`${N[t.s[0].c].e} se train nikalne ki tareekh chuno.`}</p>`+DT.L().map(x=>{const r=DT.run(x);return`<button class="rdr" data-rd="${x}" aria-pressed="${x===D}"><span><b>${DT.name(x)||ds(x)}</b>${DT.name(x)?`<small>${ds(x)}</small>`:''}</span><span class="k${r}">${r===1?'Raaste me hai':r===2?'Pahunch chuki':r===0?`<i>${hm(t.s[0].d)}</i><i>Abhi nikli nahi</i>`:''}</span></button>`}).join('')+`<label class="rdc"><span>Calendar se chuno</span><input type="date" id="rdi" min="${iso(d-5)}" max="${iso(d+60)}" value="${iso(D)}"></label>`},
+ list(){const k=DT.on(),d=today(),me=myRun(t);$('p-run').innerHTML=`<div class="r sb"><h2 id="rdh">Kis tareekh wali train?</h2><button data-x>Done</button></div><p class="m">${k>1?`Is number ki ${k} trains abhi raaste me hain. Apni wali chuno.`:`${N[t.s[0].c].e} se train nikalne ki tareekh chuno.`}</p>`+DT.L().map(x=>{const r=DT.run(x);return`<button class="rdr" data-rd="${x}" aria-pressed="${x===D}"><span><b>${DT.name(x)||ds(x)}</b>${DT.name(x)?`<small>${ds(x)}</small>`:''}${x===me?'<small class="mine">Aapki train</small>':''}</span><span class="k${r}">${r===1?'Raaste me hai':r===2?'Pahunch chuki':r===0?`<i>${hm(t.s[0].d)}</i><i>Abhi nikli nahi</i>`:''}</span></button>`}).join('')+`<label class="rdc"><span>Calendar se chuno</span><input type="date" id="rdi" min="${iso(d-5)}" max="${iso(d+60)}" value="${iso(D)}"></label>`},
  quiet(x){const k=t.no+'-'+x,a=S.qp||(S.qp=[]);if(!a.includes(k)){a.push(k);S.qp=a.slice(-40)}},
- async go(x){if(!runs(t,x)){toast('Is tareekh ko ye train nahi chalti.');$('rdi')&&($('rdi').value=iso(D));return}panel();DT.quiet(x);const no=t.no;D=x;all=false;gps.km=null;gps.msg='';PL.km=null;fill();setTimeout(toTrain,120);const b=x*1440,n=now();if(LV()&&!S.lv[no+'-'+x]&&n>b+t.s[0].d-60&&n<b+end(t)+4320){for(let i=0;i<40&&busy;i++)await new Promise(r=>setTimeout(r,250));if(t.no===no&&D===x){await refresh();if(t.no===no&&D===x)setTimeout(toTrain,120)}}}};
-document.addEventListener('click',e=>{const r=e.target.closest('[data-rd]');if(r)return DT.go(+r.dataset.rd);if(e.target.closest('#rdb'))DT.list()},true);
+ hand:'',
+ // in a moving train the phone's own place tells which run it is: only one of them can be here now
+ gps(){const g=window.MYG;if(!g||now()-g.at>3||!(g.v>=20)||g.acc>1000||location.hash!=='#live'&&location.hash||DT.hand===t.no||myRun(t)!=null||SH.on||TK.on)return false;let B=null,n=0;for(let x=today()+1;x>today()-5;x--){if(!runs(t,x)||DT.run(x)!==1)continue;n++;const r=gpsAt(t,x,g.la,g.lo);if(r.m)continue;const l=S.lv[t.no+'-'+x],d=l&&l.loc?Math.abs(r.late-dl(t,x)):r.late<-30||r.late>240?999:Math.abs(r.late);if(d<=(l&&l.loc?60:240)&&(!B||d<B.d))B={x,d}}if(!B||n<2&&B.x===D)return false;const no=t.no;keepRun(no,B.x);if(B.x!==D)DT.go(B.x,1);else if(!$('p-run').hidden)panel();toast('Aapki wali train khol di. Doosri tareekh ke liye upar wala button dabao.');return true},
+ async go(x,own){if(!runs(t,x)){toast('Is tareekh ko ye train nahi chalti.');$('rdi')&&($('rdi').value=iso(D));return}panel();DT.quiet(x);const no=t.no;if(!own){DT.hand=no;if(DT.run(x)===1||DT.run(x)===0&&x*1440+t.s[0].d-now()<720)keepRun(no,x)}D=x;all=false;gps.km=null;gps.msg='';PL.km=null;fill();setTimeout(toTrain,120);const b=x*1440,n=now();if(LV()&&!S.lv[no+'-'+x]&&n>b+t.s[0].d-60&&n<b+end(t)+4320){for(let i=0;i<40&&busy;i++)await new Promise(r=>setTimeout(r,250));if(t.no===no&&D===x){await refresh();if(t.no===no&&D===x)setTimeout(toTrain,120)}}}};
+document.addEventListener('click',e=>{const r=e.target.closest('[data-rd]');if(r)return DT.go(+r.dataset.rd);if(e.target.closest('#rdb')){$('toast').hidden=true;DT.list()}},true);
 document.addEventListener('change',e=>{if(e.target.id==='rdi'&&e.target.value)DT.go(dayN(e.target.value))});
 const coach=(t,me)=>
 ¤¤
@@ -150,10 +163,42 @@ $('run').onchange=e=>{D=+e.target.value;all=false;fill()}
 ¤
 $('run').onchange=e=>DT.go(+e.target.value)
 ¤¤
+async function open(no,day){{const n2=RNo(no);
+¤
+async function open(no,day){const ask=day==null;{const n2=RNo(no);
+¤¤
+t=by(no);D=day??best(t);all=false;
+¤
+t=by(no);D=ask?myRun(t)??day??best(t):day;all=false;
+¤¤
+var best=t=>{const d=today();
+¤
+// the run this person travels in: chosen or tracked by hand, shared with the family, with an alarm, or on a saved ticket. It stays the one that opens until it has arrived
+function myRun(t){const o=x=>x!=null&&runs(t,x)&&now()>=x*1440+t.s[0].d-360&&now()<=x*1440+end(t)+dl(t,x)+360&&(S.lv[t.no+'-'+x]||{}).st!=='completed',c=[],m=S.mr&&S.mr[t.no];if(m)c.push(m.D);for(const k of[S.fm,S.al])if(k&&k.no===t.no)c.push(k.D);
+ for(const k of[...(S.pn||[]).map(k=>k&&k.r),...(S.tk||[])])if(k&&k.no===t.no&&k.d!=null){const i=t.s.findIndex(s=>s.c===k.f);if(i>=0)c.push(k.d-Math.floor(t.s[i].d/1440))}return c.find(o)??null}
+const keepRun=(no,D)=>{const m=S.mr||(S.mr={});delete m[no];m[no]={D,at:now()};const k=Object.keys(m).sort((a,b)=>m[b].at-m[a].at);for(const x of k.slice(20))delete m[x];save()};
+var best=t=>{const mr=myRun(t);if(mr!=null)return mr;const d=today();
+¤¤
+const shGo=()=>{
+¤
+const shGo=()=>{keepRun(t.no,D);
+¤¤
+S.al={no:t.no,D,i,m:
+¤
+keepRun(t.no,D);S.al={no:t.no,D,i,m:
+¤¤
+return toast('Pehle wala station pehle chuno.');
+¤
+return toast('Pehle wala station pehle chuno.');keepRun(t.no,D);
+¤¤
+G.at=T;if(!demo)setTimeout(()=>snFix(la,lo,G.v,acc),0);
+¤
+G.at=T;if(!demo){window.MYG={la,lo,v:G.v,acc,at:T};setTimeout(()=>{snFix(la,lo,G.v,acc);DT.gps()},0)}
+¤¤
 ltab('s');setTimeout(toTrain,120);lastTry=0;auto()}
 ¤
-ltab('s');setTimeout(toTrain,120);lastTry=0;auto();if(day==null)setTimeout(()=>{if(t.no===no&&location.hash==='#live'&&DT.on()>1&&$('qp').hidden&&!document.querySelector('.sheet:not([hidden])')){DT.quiet(D);DT.list();panel('run')}},450)}
+ltab('s');setTimeout(toTrain,120);lastTry=0;auto();DT.hand='';if(ask&&DT.gps())return;if(ask&&myRun(t)===D){if(DT.on()>1)toast('Aapki wali train khol di. Doosri tareekh ke liye upar wala button dabao.')}else if(ask)setTimeout(()=>{if(t.no===no&&location.hash==='#live'&&DT.on()>1&&$('qp').hidden&&!document.querySelector('.sheet:not([hidden])')){DT.quiet(D);DT.list();panel('run')}},450)}
 ¤¤
 #updp{
 ¤
-.bar .hd{position:relative}#v-live .bar .hd #al2{width:0!important;padding:0!important;overflow:hidden;white-space:nowrap}#rdb{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:7px;white-space:nowrap;min-height:34px!important;height:34px;padding:0 14px!important;border-radius:17px!important;border:0;background:#1d4f9e!important;color:#fff!important;font-size:15px!important;font-weight:650}#rdb::after{content:'';position:absolute;inset:-7px 0}#rdb span{font-size:15px!important;color:#fff!important;font-weight:500;text-align:left!important}#rdb svg{width:12px;height:8px;flex:none}#v-live .bar .hd{min-height:46px!important}.dday{display:inline-flex;gap:8px;align-items:baseline;font-style:normal;margin:6px 0 4px;background:#e3ecfa;color:#12295e;border-radius:10px;padding:4px 10px;font-size:14px;line-height:1.3}.dday u{text-decoration:none;font-weight:750}#p-run .m{margin:2px 0 14px}.rdr{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:64px;margin-bottom:8px;padding:9px 16px!important;border:0;border-radius:18px!important;background:#fff!important;color:#12295e;text-align:left;box-shadow:inset 0 0 0 1px #0f2a5c26}.rdr b{display:block;font-size:18px;line-height:1.25}.rdr small{font-size:15px;color:#4d5f7e}.rdr[aria-pressed=true]{background:#1d4f9e!important;color:#fff!important;box-shadow:none}.rdr[aria-pressed=true] small,.rdr[aria-pressed=true]>span{color:#fff!important}.rdr>span:last-child{text-align:right;font-size:15px;font-weight:650;color:#4d5f7e}.rdr>span.k1:last-child{color:#0f6b36}.rdr i{display:block;font-style:normal}.rdr i+i{font-weight:500}.rdc{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:60px;padding:6px 16px;border-radius:18px;background:#e3ecfa;color:#12295e;font-size:17px;font-weight:650;margin:0}.rdc input{width:auto!important;min-width:150px;margin:0!important;background:#fff!important}#updp{
+.bar .hd{position:relative}#v-live .bar .hd #al2{width:0!important;padding:0!important;overflow:hidden;white-space:nowrap}#rdb{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:7px;white-space:nowrap;min-height:34px!important;height:34px;padding:0 14px!important;border-radius:17px!important;border:0;background:#1d4f9e!important;color:#fff!important;font-size:15px!important;font-weight:650}#rdb::after{content:'';position:absolute;inset:-7px 0}#rdb span{font-size:15px!important;color:#fff!important;font-weight:500;text-align:left!important}#rdb svg{width:12px;height:8px;flex:none}#v-live .bar .hd{min-height:46px!important}.dday{display:inline-flex;gap:8px;align-items:baseline;font-style:normal;margin:6px 0 4px;background:#e3ecfa;color:#12295e;border-radius:10px;padding:4px 10px;font-size:14px;line-height:1.3}.dday u{text-decoration:none;font-weight:750}#p-run .m{margin:2px 0 14px}.rdr{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:64px;margin-bottom:8px;padding:9px 16px!important;border:0;border-radius:18px!important;background:#fff!important;color:#12295e;text-align:left;box-shadow:inset 0 0 0 1px #0f2a5c26}.rdr b{display:block;font-size:18px;line-height:1.25}.rdr small{font-size:15px;color:#4d5f7e}.rdr[aria-pressed=true]{background:#1d4f9e!important;color:#fff!important;box-shadow:none}.rdr[aria-pressed=true] small,.rdr[aria-pressed=true]>span{color:#fff!important}.rdr>span:last-child{text-align:right;font-size:15px;font-weight:650;color:#4d5f7e}.rdr>span.k1:last-child{color:#0f6b36}.rdr .mine{display:block;color:#0f6b36;font-weight:650}.rdr i{display:block;font-style:normal}.rdr i+i{font-weight:500}.rdc{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:60px;padding:6px 16px;border-radius:18px;background:#e3ecfa;color:#12295e;font-size:17px;font-weight:650;margin:0}.rdc input{width:auto!important;min-width:150px;margin:0!important;background:#fff!important}#updp{
