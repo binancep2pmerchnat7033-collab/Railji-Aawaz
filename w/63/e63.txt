@@ -1,0 +1,159 @@
+bhasha6.js
+¤¤
+
+Crossed {n}|
+¤
+
+Kis tareekh wali train?|किस तारीख़ वाली ट्रेन?|Which date's train?|কোন তারিখের ট্রেন?|कोणत्या तारखेची गाडी?|કઈ તારીખની ટ્રેન?|ఏ తేదీ రైలు?
+{n} se train nikalne ki tareekh chuno.|{0} से ट्रेन निकलने की तारीख़ चुनो।|Choose the date the train leaves {0}.|{0} থেকে ট্রেন ছাড়ার তারিখ বেছে নিন।|{0} वरून गाडी सुटण्याची तारीख निवडा.|{0} થી ટ્રેન ઊપડવાની તારીખ પસંદ કરો.|{0} నుండి రైలు బయలుదేరే తేదీని ఎంచుకోండి.
+Is number ki {x} trains abhi raaste me hain. Apni wali chuno.|इस नंबर की {0} ट्रेनें अभी रास्ते में हैं। अपनी वाली चुनो।|{0} trains with this number are on the way now. Choose yours.|এই নম্বরের {0}টি ট্রেন এখন পথে আছে। আপনারটি বেছে নিন।|या नंबरच्या {0} गाड्या आता वाटेत आहेत. तुमची निवडा.|આ નંબરની {0} ટ્રેન હમણાં રસ્તામાં છે. તમારી પસંદ કરો.|ఈ నంబర్ రైళ్లు {0} ఇప్పుడు దారిలో ఉన్నాయి. మీది ఎంచుకోండి.
+Kal chali|कल चली|Left yesterday|গতকাল ছেড়েছে|काल सुटली|ગઈકાલે ઊપડી|నిన్న బయలుదేరింది
+Aaj wali|आज वाली|Today's train|আজকের ট্রেন|आजची|આજની|ఈరోజు రైలు
+Kal chalegi|कल चलेगी|Leaves tomorrow|আগামীকাল ছাড়বে|उद्या सुटेल|આવતીકાલે ઊપડશે|రేపు బయలుదేరుతుంది
+Raaste me hai|रास्ते में है|On the way|পথে আছে|वाटेत आहे|રસ્તામાં છે|దారిలో ఉంది
+Pahunch chuki|पहुँच चुकी|Has arrived|পৌঁছে গেছে|पोहोचली|પહોંચી ગઈ|చేరుకుంది
+Abhi nikli nahi|अभी निकली नहीं|Not left yet|এখনও ছাড়েনি|अजून सुटली नाही|હજી ઊપડી નથી|ఇంకా బయలుదేరలేదు
+Is tareekh ko ye train nahi chalti.|इस तारीख़ को यह ट्रेन नहीं चलती।|This train does not run on that date.|এই তারিখে এই ট্রেন চলে না।|या तारखेला ही गाडी धावत नाही.|આ તારીખે આ ટ્રેન ચાલતી નથી.|ఈ తేదీన ఈ రైలు నడవదు.
+Day {k}|दिन {0}|Day {0}|দিন {0}|दिवस {0}|દિવસ {0}|రోజు {0}
+Crossed {n}|
+¤¤¤
+bh-bho.js
+¤¤
+
+Crossed {n}|
+¤
+
+Kis tareekh wali train?|कवना तारीख वाली ट्रेन?
+{n} se train nikalne ki tareekh chuno.|{0} से ट्रेन निकले के तारीख चुनीं।
+Is number ki {x} trains abhi raaste me hain. Apni wali chuno.|एह नंबर के {0} गो ट्रेन अभी रास्ता में बा। आपन वाली चुनीं।
+Kal chali|काल्ह चलल
+Aaj wali|आज वाली
+Kal chalegi|काल्ह चली
+Raaste me hai|रास्ता में बा
+Pahunch chuki|पहुँच गइल
+Abhi nikli nahi|अभी निकलल नइखे
+Is tareekh ko ye train nahi chalti.|एह तारीख के ई ट्रेन ना चलेले।
+Day {k}|दिन {0}
+Crossed {n}|
+¤¤¤
+bh-mai.js
+¤¤
+
+Crossed {n}|
+¤
+
+Kis tareekh wali train?|कोन तारीख वला ट्रेन?
+{n} se train nikalne ki tareekh chuno.|{0} सँ ट्रेन निकलबाक तारीख चुनू।
+Is number ki {x} trains abhi raaste me hain. Apni wali chuno.|एहि नंबरक {0} टा ट्रेन एखन रस्ता मे अछि। अपन वला चुनू।
+Kal chali|काल्हि चलल
+Aaj wali|आइ वला
+Kal chalegi|काल्हि चलत
+Raaste me hai|रस्ता मे अछि
+Pahunch chuki|पहुँचि गेल
+Abhi nikli nahi|एखन निकलल नहि
+Is tareekh ko ye train nahi chalti.|एहि तारीख केँ ई ट्रेन नहि चलैत अछि।
+Day {k}|दिन {0}
+Crossed {n}|
+¤¤¤
+bh-ta.js
+¤¤
+
+Crossed {n}|
+¤
+
+Kis tareekh wali train?|எந்தத் தேதி ரயில்?
+{n} se train nikalne ki tareekh chuno.|{0} இலிருந்து ரயில் புறப்படும் தேதியைத் தேர்ந்தெடுங்கள்.
+Is number ki {x} trains abhi raaste me hain. Apni wali chuno.|இந்த எண்ணில் {0} ரயில்கள் இப்போது வழியில் உள்ளன. உங்களுடையதைத் தேர்ந்தெடுங்கள்.
+Kal chali|நேற்று புறப்பட்டது
+Aaj wali|இன்றைய ரயில்
+Kal chalegi|நாளை புறப்படும்
+Raaste me hai|வழியில் உள்ளது
+Pahunch chuki|சென்றடைந்தது
+Abhi nikli nahi|இன்னும் புறப்படவில்லை
+Is tareekh ko ye train nahi chalti.|இந்தத் தேதியில் இந்த ரயில் இயங்காது.
+Day {k}|நாள் {0}
+Crossed {n}|
+¤¤¤
+bh-ml.js
+¤¤
+
+Crossed {n}|
+¤
+
+Kis tareekh wali train?|ഏത് തീയതിയിലെ ട്രെയിൻ?
+{n} se train nikalne ki tareekh chuno.|{0} ൽ നിന്ന് ട്രെയിൻ പുറപ്പെടുന്ന തീയതി തിരഞ്ഞെടുക്കൂ.
+Is number ki {x} trains abhi raaste me hain. Apni wali chuno.|ഈ നമ്പറിലെ {0} ട്രെയിനുകൾ ഇപ്പോൾ വഴിയിലാണ്. നിങ്ങളുടേത് തിരഞ്ഞെടുക്കൂ.
+Kal chali|ഇന്നലത്തേത്
+Aaj wali|ഇന്നത്തെ ട്രെയിൻ
+Kal chalegi|നാളെ പുറപ്പെടും
+Raaste me hai|വഴിയിലാണ്
+Pahunch chuki|എത്തിക്കഴിഞ്ഞു
+Abhi nikli nahi|ഇതുവരെ പുറപ്പെട്ടിട്ടില്ല
+Is tareekh ko ye train nahi chalti.|ഈ തീയതിയിൽ ഈ ട്രെയിൻ ഓടില്ല.
+Day {k}|ദിവസം {0}
+Crossed {n}|
+¤¤¤
+sw.js
+¤¤
+const V='rs63'
+¤
+const V='rs64'
+¤¤¤
+index.html
+¤¤
+<i id="vver">v62</i>
+¤
+<i id="vver">v63</i>
+¤¤
+const V=62,
+¤
+const V=63,
+¤¤
+<b>RailJi v62</b>
+¤
+<b>RailJi v63</b>
+¤¤
+<button id="al2" data-xl="*"
+¤
+<button id="rdb" data-p="run" aria-haspopup="dialog"></button><button id="al2" data-xl="*"
+¤¤
+<div id="p-more" class="sheet g" role="dialog" aria-label="Options" hidden>
+¤
+<div id="p-run" class="sheet" role="dialog" aria-labelledby="rdh" hidden></div><div id="p-more" class="sheet g" role="dialog" aria-label="Options" hidden>
+¤¤
+Platform '+s.pf}${dy?' · Day '+(dy+1):''}</small></div>
+¤
+Platform '+s.pf}</small>${DT.tag(i)}</div>
+¤¤
+
+const coach=(t,me)=>
+¤
+
+// ---- which date's train: a long train runs two or three times at once under one number, so the start date stands on the page and opens a list
+const DT={run:x=>{const b=x*1440,l=S.lv[t.no+'-'+x],n=now(),w=where(t,x);if(w.k==='run'||w.k==='halt')return 1;if(w.k==='before')return n<b+t.s[0].d+dl(t,x)?0:1;return l||n>b+end(t)+dl(t,x)+360?2:-1},
+ name:x=>({'-1':'Kal chali',0:'Aaj wali',1:'Kal chalegi'})[x-today()]||'',on:()=>{let k=0;for(let x=today();x>today()-5;x--)if(runs(t,x)&&DT.run(x)===1)k++;return k},
+ L(){const d=today(),p=[],f=[];for(let x=d-1;x>d-6&&p.length<4;x--)if(runs(t,x)&&(x===D||x*1440+end(t)+dl(t,x)>now()-1440))p.unshift(x);for(let x=d;x<d+15&&f.length<3;x++)if(runs(t,x))f.push(x);const a=[...p,...f];if(!a.includes(D))a.push(D);return a.sort((m,n)=>m-n)},
+ tag(i){const s=t.s[i],g=x=>Math.floor((x.d??x.a)/1440),a=Math.floor((i?s.a:s.d)/1440),p=i?g(t.s[i-1]):-1;return end(t)>=1440&&a!==p?`<em class="dday"><u>Day ${a+1}</u><span>${ds(D+a)}</span></em>`:''},
+ btn(){const b=$('rdb'),h=`<b>${DT.name(D)||ds(D)}</b><svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round"/></svg>`;if(b.dataset.h!==h){b.dataset.h=h;b.innerHTML=h}},
+ list(){const k=DT.on(),d=today();$('p-run').innerHTML=`<div class="r sb"><h2 id="rdh">Kis tareekh wali train?</h2><button data-x>Done</button></div><p class="m">${k>1?`Is number ki ${k} trains abhi raaste me hain. Apni wali chuno.`:`${N[t.s[0].c].e} se train nikalne ki tareekh chuno.`}</p>`+DT.L().map(x=>{const r=DT.run(x);return`<button class="rdr" data-rd="${x}" aria-pressed="${x===D}"><span><b>${DT.name(x)||ds(x)}</b>${DT.name(x)?`<small>${ds(x)}</small>`:''}</span><span class="k${r}">${r===1?'Raaste me hai':r===2?'Pahunch chuki':r===0?`<i>${hm(t.s[0].d)}</i><i>Abhi nikli nahi</i>`:''}</span></button>`}).join('')+`<label class="rdc"><span>Calendar se chuno</span><input type="date" id="rdi" min="${iso(d-5)}" max="${iso(d+60)}" value="${iso(D)}"></label>`},
+ quiet(x){const k=t.no+'-'+x,a=S.qp||(S.qp=[]);if(!a.includes(k)){a.push(k);S.qp=a.slice(-40)}},
+ async go(x){if(!runs(t,x)){toast('Is tareekh ko ye train nahi chalti.');$('rdi')&&($('rdi').value=iso(D));return}panel();DT.quiet(x);const no=t.no;D=x;all=false;gps.km=null;gps.msg='';PL.km=null;fill();setTimeout(toTrain,120);const b=x*1440,n=now();if(LV()&&!S.lv[no+'-'+x]&&n>b+t.s[0].d-60&&n<b+end(t)+4320){for(let i=0;i<40&&busy;i++)await new Promise(r=>setTimeout(r,250));if(t.no===no&&D===x){await refresh();if(t.no===no&&D===x)setTimeout(toTrain,120)}}}};
+document.addEventListener('click',e=>{const r=e.target.closest('[data-rd]');if(r)return DT.go(+r.dataset.rd);if(e.target.closest('#rdb'))DT.list()},true);
+document.addEventListener('change',e=>{if(e.target.id==='rdi'&&e.target.value)DT.go(dayN(e.target.value))});
+const coach=(t,me)=>
+¤¤
+$('run').innerHTML=o.map(x=>
+¤
+DT.btn();$('run').innerHTML=o.map(x=>
+¤¤
+$('run').onchange=e=>{D=+e.target.value;all=false;fill()}
+¤
+$('run').onchange=e=>DT.go(+e.target.value)
+¤¤
+ltab('s');setTimeout(toTrain,120);lastTry=0;auto()}
+¤
+ltab('s');setTimeout(toTrain,120);lastTry=0;auto();if(day==null)setTimeout(()=>{if(t.no===no&&location.hash==='#live'&&DT.on()>1&&$('qp').hidden&&!document.querySelector('.sheet:not([hidden])')){DT.quiet(D);DT.list();panel('run')}},450)}
+¤¤
+#updp{
+¤
+.bar .hd{position:relative}#v-live .bar .hd #al2{width:0!important;padding:0!important;overflow:hidden;white-space:nowrap}#rdb{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:7px;white-space:nowrap;min-height:34px!important;height:34px;padding:0 14px!important;border-radius:17px!important;border:0;background:#1d4f9e!important;color:#fff!important;font-size:15px!important;font-weight:650}#rdb::after{content:'';position:absolute;inset:-7px 0}#rdb span{font-size:15px!important;color:#fff!important;font-weight:500;text-align:left!important}#rdb svg{width:12px;height:8px;flex:none}#v-live .bar .hd{min-height:46px!important}.dday{display:inline-flex;gap:8px;align-items:baseline;font-style:normal;margin:6px 0 4px;background:#e3ecfa;color:#12295e;border-radius:10px;padding:4px 10px;font-size:14px;line-height:1.3}.dday u{text-decoration:none;font-weight:750}#p-run .m{margin:2px 0 14px}.rdr{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:64px;margin-bottom:8px;padding:9px 16px!important;border:0;border-radius:18px!important;background:#fff!important;color:#12295e;text-align:left;box-shadow:inset 0 0 0 1px #0f2a5c26}.rdr b{display:block;font-size:18px;line-height:1.25}.rdr small{font-size:15px;color:#4d5f7e}.rdr[aria-pressed=true]{background:#1d4f9e!important;color:#fff!important;box-shadow:none}.rdr[aria-pressed=true] small,.rdr[aria-pressed=true]>span{color:#fff!important}.rdr>span:last-child{text-align:right;font-size:15px;font-weight:650;color:#4d5f7e}.rdr>span.k1:last-child{color:#0f6b36}.rdr i{display:block;font-style:normal}.rdr i+i{font-weight:500}.rdc{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:60px;padding:6px 16px;border-radius:18px;background:#e3ecfa;color:#12295e;font-size:17px;font-weight:650;margin:0}.rdc input{width:auto!important;min-width:150px;margin:0!important;background:#fff!important}#updp{
