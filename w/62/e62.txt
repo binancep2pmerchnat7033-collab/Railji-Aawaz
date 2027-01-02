@@ -97,7 +97,7 @@ const LVJ={no:null,ok:(l,x)=>l.no===x.no||RNo(l.no)===x.no||RNo(x.no)===l.no,
  async add(L,O,E,a,z,direct){LVJ.no=null;const n=now();if(!LV()||navigator.onLine===false||a>n+470)return L;
   const late=direct(O,E,n-720,a-.5),cs=[...new Set([...L.filter(x=>x.dep<n+480),...late].map(x=>x.o))].sort((p,q)=>O.indexOf(p)-O.indexOf(q)).slice(0,2);if(!cs.length)return L;
   await Promise.race([Promise.all(cs.map(c=>lbGet(c))),new Promise(k=>setTimeout(k,5000))]);
-  const see=x=>{const b=lbOk(x.o);if(!b)return null;const l=b.L.find(l=>LVJ.ok(l,x)&&Math.abs(l.b-l.late-x.dep)<=90);if(!l)return null;const sch=l.b-l.late;return{...x,sch,dep:l.ty==='at-station'?Math.max(n,l.b):l.b,arr:x.arr+l.b-x.dep,pf:l.pf,lv:{late:l.late,pf:l.pf,ty:l.ty}}};
+  const see=x=>{const b=lbOk(x.o);if(!b)return null;const nr=l=>Math.abs(l.b-l.late-x.dep)<=90,l=b.L.find(l=>l.no===x.no&&nr(l))||b.L.find(l=>LVJ.ok(l,x)&&nr(l));if(!l)return null;const sch=l.b-l.late;return{...x,sch,dep:l.ty==='at-station'?Math.max(n,l.b):l.b,arr:x.arr+l.b-x.dep,pf:l.pf,lv:{late:l.late,pf:l.pf,ty:l.ty}}};
   const R=[];for(const x of late){const y=see(x);if(y&&y.lv.ty!=='cancelled'&&y.dep>=a-1&&y.dep<=z&&!R.some(r=>r.no===y.no))R.push(y)}
   for(const x of L){const y=see(x)||x;if(y.lv&&y.lv.ty==='cancelled'){LVJ.no??=y;continue}if(!R.some(r=>r.no===y.no&&Math.abs(r.dep-y.dep)<90))R.push(y)}
   return R.sort((p,q)=>p.dep-q.dep)},
