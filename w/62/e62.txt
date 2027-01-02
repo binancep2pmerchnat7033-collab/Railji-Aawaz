@@ -1,0 +1,139 @@
+bhasha6.js
+¤¤
+
+Crossed {n}|
+¤
+
+{n} par ye train platform {x} par aayegi.|{0} पर यह ट्रेन प्लेटफ़ॉर्म {1} पर आएगी।|At {0} this train will come on platform {1}.|{0} এ এই ট্রেন প্ল্যাটফর্ম {1} এ আসবে।|{0} वर ही गाडी प्लॅटफॉर्म {1} वर येईल.|{0} પર આ ટ્રેન પ્લેટફોર્મ {1} પર આવશે.|{0} లో ఈ రైలు ప్లాట్<zn>ఫారం {1} కి వస్తుంది.
+Timetable ke hisaab se ise {t} jaana tha.|टाइमटेबल के हिसाब से इसे {0} जाना था।|By the timetable it was to leave at {0}.|টাইমটেবিল অনুযায়ী এর {0} ছাড়ার কথা ছিল।|वेळापत्रकानुसार ही {0} सुटणार होती.|ટાઇમટેબલ પ્રમાણે આ {0} ઊપડવાની હતી.|టైమ్<zn>టేబుల్ ప్రకారం ఇది {0} బయలుదేరాలి.
+Abhi late hone ki koi khabar nahi hai.|अभी लेट होने की कोई ख़बर नहीं है।|There is no news of a delay right now.|এখন দেরির কোনো খবর নেই।|सध्या उशीर होण्याची काही बातमी नाही.|હમણાં મોડી હોવાના કોઈ સમાચાર નથી.|ప్రస్తుతం ఆలస్యం గురించి ఎలాంటి సమాచారం లేదు.
+Abhi ye {n} ke paas hai, {k} kilometer door.|अभी यह {0} के पास है, {1} किलोमीटर दूर।|It is near {0} now, {1} kilometres away.|এখন এটি {0} এর কাছে আছে, {1} কিলোমিটার দূরে।|आता ही {0} जवळ आहे, {1} किलोमीटर दूर.|હમણાં આ {0} પાસે છે, {1} કિલોમીટર દૂર.|ఇప్పుడు ఇది {0} దగ్గర ఉంది, {1} కిలోమీటర్ల దూరంలో.
+Ye live khabar hai, time thoda badal sakta hai.|यह लाइव ख़बर है, समय थोड़ा बदल सकता है।|This is live news, and the time can change a little.|এটি লাইভ খবর, সময় একটু বদলাতে পারে।|ही लाईव्ह बातमी आहे, वेळ थोडी बदलू शकते.|આ લાઇવ સમાચાર છે, સમય થોડો બદલાઈ શકે.|ఇది లైవ్ సమాచారం, సమయం కొద్దిగా మారవచ్చు.
+{n} par ye train platform {x} par khadi hai.|{0} पर यह ट्रेन प्लेटफ़ॉर्म {1} पर खड़ी है।|At {0} this train is standing on platform {1}.|{0} এ এই ট্রেন প্ল্যাটফর্ম {1} এ দাঁড়িয়ে আছে।|{0} वर ही गाडी प्लॅटफॉर्म {1} वर उभी आहे.|{0} પર આ ટ્રેન પ્લેટફોર્મ {1} પર ઊભી છે.|{0} లో ఈ రైలు ప్లాట్<zn>ఫారం {1} పై ఆగి ఉంది.
+Crossed {n}|
+¤¤¤
+bh-bho.js
+¤¤
+
+Crossed {n}|
+¤
+
+{n} par ye train platform {x} par aayegi.|{0} पर ई ट्रेन प्लेटफॉर्म {1} पर आई।
+Timetable ke hisaab se ise {t} jaana tha.|टाइमटेबल के हिसाब से एकरा {0} जाए के रहे।
+Abhi late hone ki koi khabar nahi hai.|अभी लेट होखे के कवनो खबर नइखे।
+Abhi ye {n} ke paas hai, {k} kilometer door.|अभी ई {0} के लगे बा, {1} किलोमीटर दूर।
+Ye live khabar hai, time thoda badal sakta hai.|ई लाइव खबर बा, समय तनी बदल सकेला।
+{n} par ye train platform {x} par khadi hai.|{0} पर ई ट्रेन प्लेटफॉर्म {1} पर खड़ा बा।
+Crossed {n}|
+¤¤¤
+bh-mai.js
+¤¤
+
+Crossed {n}|
+¤
+
+{n} par ye train platform {x} par aayegi.|{0} पर ई ट्रेन प्लेटफॉर्म {1} पर आओत।
+Timetable ke hisaab se ise {t} jaana tha.|टाइमटेबलक हिसाबे एकरा {0} जेबाक छल।
+Abhi late hone ki koi khabar nahi hai.|एखन लेट होयबाक कोनो खबरि नहि अछि।
+Abhi ye {n} ke paas hai, {k} kilometer door.|एखन ई {0} लग अछि, {1} किलोमीटर दूर।
+Ye live khabar hai, time thoda badal sakta hai.|ई लाइव खबरि अछि, समय कनेक बदलि सकैत अछि।
+{n} par ye train platform {x} par khadi hai.|{0} पर ई ट्रेन प्लेटफॉर्म {1} पर ठाढ़ अछि।
+Crossed {n}|
+¤¤¤
+bh-ta.js
+¤¤
+
+Crossed {n}|
+¤
+
+{n} par ye train platform {x} par aayegi.|{0} இல் இந்த ரயில் நடைமேடை {1} க்கு வரும்.
+Timetable ke hisaab se ise {t} jaana tha.|கால அட்டவணைப்படி இது {0} புறப்பட வேண்டியது.
+Abhi late hone ki koi khabar nahi hai.|இப்போது தாமதம் பற்றிய தகவல் எதுவும் இல்லை.
+Abhi ye {n} ke paas hai, {k} kilometer door.|இப்போது இது {0} அருகில் உள்ளது, {1} கிலோமீட்டர் தொலைவில்.
+Ye live khabar hai, time thoda badal sakta hai.|இது நேரலைத் தகவல், நேரம் சற்று மாறலாம்.
+{n} par ye train platform {x} par khadi hai.|{0} இல் இந்த ரயில் நடைமேடை {1} இல் நிற்கிறது.
+Crossed {n}|
+¤¤¤
+bh-ml.js
+¤¤
+
+Crossed {n}|
+¤
+
+{n} par ye train platform {x} par aayegi.|{0} ൽ ഈ ട്രെയിൻ പ്ലാറ്റ്ഫോം {1} ൽ വരും.
+Timetable ke hisaab se ise {t} jaana tha.|ടൈംടേബിൾ പ്രകാരം ഇത് {0} പുറപ്പെടേണ്ടതായിരുന്നു.
+Abhi late hone ki koi khabar nahi hai.|ഇപ്പോൾ വൈകുന്നതായി വിവരമൊന്നുമില്ല.
+Abhi ye {n} ke paas hai, {k} kilometer door.|ഇപ്പോൾ ഇത് {0} അടുത്താണ്, {1} കിലോമീറ്റർ അകലെ.
+Ye live khabar hai, time thoda badal sakta hai.|ഇത് ലൈവ് വിവരമാണ്, സമയം അല്പം മാറാം.
+{n} par ye train platform {x} par khadi hai.|{0} ൽ ഈ ട്രെയിൻ പ്ലാറ്റ്ഫോം {1} ൽ നിൽക്കുന്നു.
+Crossed {n}|
+¤¤¤
+sw.js
+¤¤
+const V='rs62'
+¤
+const V='rs63'
+¤¤¤
+index.html
+¤¤
+<i id="vver">v61</i>
+¤
+<i id="vver">v62</i>
+¤¤
+const V=61,
+¤
+const V=62,
+¤¤
+<b>RailJi v61</b>
+¤
+<b>RailJi v62</b>
+¤¤
+
+let {parse1,asking,jaw,ALT,
+¤
+
+// ---- the answer by voice uses the live board of the station: how late, which platform, cancelled, and the trains that should have left but have not come yet
+const LVJ={no:null,ok:(l,x)=>l.no===x.no||RNo(l.no)===x.no||RNo(x.no)===l.no,
+ async add(L,O,E,a,z,direct){LVJ.no=null;const n=now();if(!LV()||navigator.onLine===false||a>n+470)return L;
+  const late=direct(O,E,n-720,a-.5),cs=[...new Set([...L.filter(x=>x.dep<n+480),...late].map(x=>x.o))].sort((p,q)=>O.indexOf(p)-O.indexOf(q)).slice(0,2);if(!cs.length)return L;
+  await Promise.race([Promise.all(cs.map(c=>lbGet(c))),new Promise(k=>setTimeout(k,5000))]);
+  const see=x=>{const b=lbOk(x.o);if(!b)return null;const l=b.L.find(l=>LVJ.ok(l,x)&&Math.abs(l.b-l.late-x.dep)<=90);if(!l)return null;const sch=l.b-l.late;return{...x,sch,dep:l.ty==='at-station'?Math.max(n,l.b):l.b,arr:x.arr+l.b-x.dep,pf:l.pf,lv:{late:l.late,pf:l.pf,ty:l.ty}}};
+  const R=[];for(const x of late){const y=see(x);if(y&&y.lv.ty!=='cancelled'&&y.dep>=a-1&&y.dep<=z&&!R.some(r=>r.no===y.no))R.push(y)}
+  for(const x of L){const y=see(x)||x;if(y.lv&&y.lv.ty==='cancelled'){LVJ.no??=y;continue}if(!R.some(r=>r.no===y.no&&Math.abs(r.dep-y.dep)<90))R.push(y)}
+  return R.sort((p,q)=>p.dep-q.dep)},
+ // where the train is now, in one line; only when the news is fresh
+ async at(f){if(!f.lv||f.lv.ty!=='upcoming'||f.dep-now()>240)return null;try{const d=await Promise.race([api(`/v1/trains/${f.no}/live?haltsOnly=false&includeCoordinates=true&date=${iso(f.D)}`),new Promise((_,n)=>setTimeout(n,3500))]),l=d&&d.currentLocation,T=v=>Date.parse(v)/6e4+330;if(!l||l.distanceFromOriginKm==null||!(now()-T(d.lastUpdatedAt)<30))return null;
+   const s=(d.route||[]).find(r=>r.stationCode===f.o),k=s?Math.round(+s.distance-l.distanceFromOriginKm):0,c=l.stationCode;if(!(k>0)||!N[c]||c===f.o)return null;return[`Abhi ye ${nmE(c)} ke paas hai, ${k} kilometer door.`,`अभी यह ${nmH(c)} के पास है, ${k} किलोमीटर दूर।`]}catch{return null}},
+ say(f){const v=f.lv,p=[];if(v.ty==='at-station'&&!(v.pf&&v.pf!=='?'))p.push([`${tc(f.nm)} abhi ${nmE(f.o)} station par khadi hai.`,`${tc(f.nm)} अभी ${nmH(f.o)} स्टेशन पर खड़ी है।`]);
+  if(v.late>=3){const c=clk(f.sch),d=dur(v.late);p.push([`Train ${d[0]} late hai. Timetable ke hisaab se ise ${c[0]} par jaana tha.`,`ट्रेन ${d[1]} लेट है। टाइमटेबल के हिसाब से इसे ${c[1]} पर जाना था।`])}else if(v.ty==='not-started')p.push(['Abhi late hone ki koi khabar nahi hai.','अभी लेट होने की कोई ख़बर नहीं है।']);else p.push(['Train time par hai.','ट्रेन समय पर है।']);return p},
+ pf:f=>f.lv.pf&&f.lv.pf!=='?'?f.lv.ty==='at-station'?[`${nmE(f.o)} par ye train platform ${f.lv.pf} par khadi hai. Station ke board par ek baar dekh lijiye.`,`${nmH(f.o)} पर यह ट्रेन प्लेटफ़ॉर्म ${f.lv.pf} पर खड़ी है। स्टेशन के बोर्ड पर एक बार देख लीजिए।`]:[`${nmE(f.o)} par ye train platform ${f.lv.pf} par aayegi. Station ke board par ek baar dekh lijiye.`,`${nmH(f.o)} पर यह ट्रेन प्लेटफ़ॉर्म ${f.lv.pf} पर आएगी। स्टेशन के बोर्ड पर एक बार देख लीजिए।`]:['Station ke board par platform dekh lijiye.','स्टेशन के बोर्ड पर प्लेटफ़ॉर्म देख लीजिए।'],
+ tag:x=>x.lv?`<em class="vlv">${x.lv.late>=3?`<u class="l">${du(x.lv.late)} late</u>`:x.lv.ty==='not-started'?'':'<u class="o">Time par</u>'}${x.lv.pf&&x.lv.pf!=='?'?`<u>Platform ${esc(x.lv.pf)}</u>`:''}</em>`:''};
+let {parse1,asking,jaw,ALT,
+¤¤
+L=direct(GRP[o0]||O,E,a,a+1440);widened=L.length>0}
+¤
+L=direct(GRP[o0]||O,E,a,a+1440);widened=L.length>0}if(!widened&&!live)try{L=await LVJ.add(L,GRP[o0]&&s.jj?GRP[o0]:O,E,a,z,direct)}catch(e){console.error(e)}
+¤¤
+${nmH(f.c)} ${c2[1]} पर पहुँचाएगी, ${u[1]} लगेंगे।`]];if(g)
+¤
+${nmH(f.c)} ${c2[1]} पर पहुँचाएगी, ${u[1]} लगेंगे।`]];if(f.lv){const w=await LVJ.at(f);parts.push(...LVJ.say(f),...(w?[w]:[]),LVJ.pf(f))}if(LVJ.no&&LVJ.no.dep<=f.dep)parts.unshift([`${tc(LVJ.no.nm)} cancel hai.`,`${tc(LVJ.no.nm)} कैंसिल है।`]);if(g)
+¤¤
+Isse pehle bhi local mil sakti hai.','ध्यान रहे, मुंबई और चेन्नई की सारी लोकल मेरे पास नहीं हैं। इससे पहले भी लोकल मिल सकती है।']);parts.push(src);
+¤
+Isse pehle bhi local mil sakti hai.','ध्यान रहे, मुंबई और चेन्नई की सारी लोकल मेरे पास नहीं हैं। इससे पहले भी लोकल मिल सकती है।']);parts.push(f.lv?['Ye live khabar hai, time thoda badal sakta hai.','यह लाइव ख़बर है, समय थोड़ा बदल सकता है।']:src);
+¤¤
+if(k==='pf')return r.pf&&r.pf!=='?'?
+¤
+if(k==='pf')return r.lv&&r.pf!=='?'?say(`${nmE(r.o)} par ye train platform ${r.pf} par aayegi. Station ke board par ek baar dekh lijiye.`,`${nmH(r.o)} पर यह ट्रेन प्लेटफ़ॉर्म ${r.pf} पर आएगी। स्टेशन के बोर्ड पर एक बार देख लीजिए।`):r.pf&&r.pf!=='?'?
+¤¤
+ka safar. Number ${esc(x.no)}</small></button>`)(r.rows[0])
+¤
+ka safar. Number ${esc(x.no)}</small>${LVJ.tag(x)}</button>`)(r.rows[0])
+¤¤
+:esc(nmE(x.c))+' '+hm(x.arr)+', '+du(x.arr-x.dep)}</small></button>`).join('')+(r.all?
+¤
+:esc(nmE(x.c))+' '+hm(x.arr)+', '+du(x.arr-x.dep)}</small>${LVJ.tag(x)}</button>`).join('')+(r.all?
+¤¤
+#updp{
+¤
+.vlv{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;font-style:normal;grid-column:1/-1;flex-basis:100%}.vlv u{text-decoration:none;font-weight:800;font-size:15px;line-height:1.3;border-radius:999px;padding:4px 12px;background:#12295e;color:#fff}.vlv .l{background:#c3161c}.vlv .o{background:#0f6b36}#updp{
